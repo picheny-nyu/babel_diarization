@@ -1,0 +1,2 @@
+pyannote.audio
+soundfile>=0.12.1
