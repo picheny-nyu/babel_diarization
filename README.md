@@ -17,7 +17,7 @@ docker build -t babel-diarization:py312-sph .
 ### Verify SPH support in the built image
 
 ```bash
-docker run --rm babel-diarization:py312-sph python -c "import soundfile as sf; print('NIST' in sf.available_formats())"
+docker run --rm babel-diarization:py312-sph python -c "import soundfile as sf; formats = sf.available_formats(); print(formats); assert 'NIST' in formats"
 ```
 
-The command should print `True`.
+The command should print the available format map and exit successfully.
