@@ -1,2 +1,2 @@
-pyannote.audio
-soundfile>=0.12.1
+pyannote.audio==3.1.1
+soundfile==0.12.1
