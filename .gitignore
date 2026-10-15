@@ -1,0 +1,11 @@
+*_finetune_10pct/
+*_hyp_rttm/
+*_ref_rttm*/
+*.pt
+*.png
+*.out
+*.err
+*.squashfs
+#*#
+*~
+__pycache__/
