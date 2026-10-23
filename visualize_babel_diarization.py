@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plot mixed Babel audio with reference and hypothesis RTTM speaker turns."""
+"""Plot Babel inLine/outLine waveforms with reference and hypothesis RTTM speaker turns."""
 
 import argparse
 import re
@@ -30,7 +30,7 @@ def find_audio_pair(babel_root: Path, corpus: str, split: str, record_id: str):
     raise FileNotFoundError(f"Could not find both audio channels for {record_id}")
 
 
-def load_mixed_waveform(inline_path: Path, outline_path: Path, sample_rate: int):
+def load_channel_waveforms(inline_path: Path, outline_path: Path, sample_rate: int):
     waveforms = []
     for path in (inline_path, outline_path):
         waveform, source_rate = torchaudio.load(str(path))
@@ -40,7 +40,14 @@ def load_mixed_waveform(inline_path: Path, outline_path: Path, sample_rate: int)
             waveform = torchaudio.functional.resample(waveform, source_rate, sample_rate)
         waveforms.append(waveform[0])
     common_length = min(w.numel() for w in waveforms)
-    return waveforms[0][:common_length] + waveforms[1][:common_length]
+    return waveforms[0][:common_length], waveforms[1][:common_length]
+
+
+def envelope(excerpt, envelope_size, start, sample_rate):
+    usable = len(excerpt) // envelope_size * envelope_size
+    blocks = excerpt[:usable].reshape(-1, envelope_size)
+    times = start + (np.arange(len(blocks)) + 0.5) * envelope_size / sample_rate
+    return times, blocks.min(axis=1), blocks.max(axis=1)
 
 
 def read_rttm(path: Path):
@@ -126,33 +133,40 @@ def main():
     branch, inline_path, outline_path = find_audio_pair(
         args.babel_root, args.corpus, args.split, args.record_id
     )
-    waveform = load_mixed_waveform(inline_path, outline_path, args.sample_rate)
-    audio_duration = waveform.numel() / args.sample_rate
+    inline_wave, outline_wave = load_channel_waveforms(inline_path, outline_path, args.sample_rate)
+    audio_duration = inline_wave.numel() / args.sample_rate
     start = min(args.start, audio_duration)
     end = min(start + args.duration, audio_duration)
     first = int(start * args.sample_rate)
     last = int(end * args.sample_rate)
-    excerpt = waveform[first:last].numpy()
 
     envelope_size = max(1, round(args.envelope_ms * args.sample_rate / 1000.0))
-    usable = len(excerpt) // envelope_size * envelope_size
-    blocks = excerpt[:usable].reshape(-1, envelope_size)
-    times = start + (np.arange(len(blocks)) + 0.5) * envelope_size / args.sample_rate
+    channels = []
+    for label, wave, color in (
+        ("inLine", inline_wave, "#3569a8"),
+        ("outLine", outline_wave, "#c4622d"),
+    ):
+        times, low, high = envelope(wave[first:last].numpy(), envelope_size, start, args.sample_rate)
+        channels.append((label, times, low, high, color))
+    # Shared amplitude range keeps the inLine/outLine level difference visible.
+    peak = max(float(np.abs(np.concatenate([low, high])).max()) for _, _, low, high, _ in channels)
 
     reference = read_rttm(reference_path)
     hypothesis = read_rttm(args.hypothesis_rttm)
 
     fig, axes = plt.subplots(
-        3, 1, figsize=(15, 8), sharex=True,
-        gridspec_kw={"height_ratios": [2.0, 1.2, 1.2]}, constrained_layout=True,
+        4, 1, figsize=(15, 10), sharex=True,
+        gridspec_kw={"height_ratios": [1.4, 1.4, 1.2, 1.2]}, constrained_layout=True,
     )
-    axes[0].fill_between(times, blocks.min(axis=1), blocks.max(axis=1), color="#3569a8", alpha=0.8)
-    axes[0].set_ylabel("Amplitude")
+    for ax, (label, times, low, high, color) in zip(axes[:2], channels):
+        ax.fill_between(times, low, high, color=color, alpha=0.85)
+        ax.set_ylim(-peak * 1.05, peak * 1.05)
+        ax.set_ylabel(f"{label} amp.")
+        ax.grid(axis="x", alpha=0.25)
     axes[0].set_title(f"{args.record_id} ({branch}), {start:.1f}–{end:.1f} s", loc="left")
-    axes[0].grid(axis="x", alpha=0.25)
-    plot_turns(axes[1], reference, start, end, "Reference RTTM")
-    plot_turns(axes[2], hypothesis, start, end, "Hypothesis RTTM")
-    axes[2].set_xlabel("Time (s)")
+    plot_turns(axes[2], reference, start, end, "Reference RTTM")
+    plot_turns(axes[3], hypothesis, start, end, "Hypothesis RTTM")
+    axes[3].set_xlabel("Time (s)")
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.output, dpi=180)

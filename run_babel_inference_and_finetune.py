@@ -503,9 +503,17 @@ class BabelSegmentationDataset(torch.utils.data.Dataset):
             self._cache[item_idx] = (waveform, sr, segments_in, segments_out)
         return self._cache[item_idx]
 
+    def preload(self) -> None:
+        """Decode every selected recording in the parent so forked workers share one copy."""
+        for item_idx in sorted({item_idx for item_idx, _ in self.index}):
+            self._get_cached(item_idx)
+
     def __getitem__(self, idx: int) -> Dict:
         item_idx, chunk_start = self.index[idx]
         waveform, sr, segments_in, segments_out = self._get_cached(item_idx)
+        chunk_end = chunk_start + self.chunk_duration
+        segments_in = [s for s in segments_in if s[1] > chunk_start and s[0] < chunk_end]
+        segments_out = [s for s in segments_out if s[1] > chunk_start and s[0] < chunk_end]
 
         start_sample = int(round(chunk_start * sr))
         num_samples = int(round(self.chunk_duration * sr))
@@ -781,6 +789,10 @@ def run_finetune(args: argparse.Namespace, selected_keys: List[str]) -> None:
         flush=True,
     )
 
+    preload_t0 = time.perf_counter()
+    dataset.preload()
+    print(f"[finetune] preloaded audio in {time.perf_counter() - preload_t0:.1f}s", flush=True)
+
     loader = torch.utils.data.DataLoader(
         dataset,
         batch_size=args.batch_size,
@@ -788,6 +800,8 @@ def run_finetune(args: argparse.Namespace, selected_keys: List[str]) -> None:
         num_workers=args.num_workers,
         collate_fn=collate_finetune_batch,
         drop_last=False,
+        pin_memory=torch.cuda.is_available(),
+        persistent_workers=args.num_workers > 0,
     )
 
     print(f"[init] loading base diarization pipeline: {args.base_pipeline}", flush=True)
@@ -805,6 +819,26 @@ def run_finetune(args: argparse.Namespace, selected_keys: List[str]) -> None:
     if device == "cuda" and not torch.cuda.is_available():
         print("[init] requested cuda but CUDA is unavailable; falling back to cpu", flush=True)
         device = "cpu"
+
+    if args.from_scratch:
+        torch.manual_seed(args.seed)
+        before = {name: p.detach().clone() for name, p in model.named_parameters()}
+        reset_count = 0
+        for module in model.modules():
+            reset = getattr(module, "reset_parameters", None)
+            if callable(reset):
+                reset()
+                reset_count += 1
+        # Modules without reset_parameters (e.g. the SincNet filterbank) keep pretrained values.
+        unchanged = [
+            name for name, p in model.named_parameters()
+            if p.numel() > 1 and torch.equal(p.detach(), before[name])
+        ]
+        print(
+            f"[init] --from-scratch: reinitialized {reset_count} modules; "
+            f"{len(unchanged)} of {len(before)} parameter tensors unchanged: {unchanged}",
+            flush=True,
+        )
 
     model = model.to(device)
     model.train()
@@ -951,6 +985,11 @@ def main() -> None:
     )
     parser.add_argument("--epochs", type=int, default=5, help="Fine-tuning epochs (--mode finetune only).")
     parser.add_argument("--lr", type=float, default=1e-4, help="Fine-tuning learning rate (--mode finetune only).")
+    parser.add_argument(
+        "--from-scratch",
+        action="store_true",
+        help="Reinitialize the segmentation weights before training instead of fine-tuning (--mode finetune only).",
+    )
     parser.add_argument(
         "--chunk-duration",
         type=float,

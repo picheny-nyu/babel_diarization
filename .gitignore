@@ -1,4 +1,9 @@
 *_finetune_10pct/
+*_finetune_*/
+*_scratch_*/
+finetune_out/
+hyp_rttm_*/
+merged_audio_*/
 *_hyp_rttm/
 *_ref_rttm*/
 *.pt
