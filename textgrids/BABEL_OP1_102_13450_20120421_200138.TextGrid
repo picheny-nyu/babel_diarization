@@ -1,0 +1,5096 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0
+xmax = 599.700000
+tiers? <exists>
+size = 4
+item []:
+    item [1]:
+        class = "IntervalTier"
+        name = "Reference speaker 1"
+        xmin = 0
+        xmax = 599.700000
+        intervals: size = 319
+        intervals [1]:
+            xmin = 0.000000
+            xmax = 12.198000
+            text = ""
+        intervals [2]:
+            xmin = 12.198000
+            xmax = 12.536000
+            text = "speech"
+        intervals [3]:
+            xmin = 12.536000
+            xmax = 15.539000
+            text = ""
+        intervals [4]:
+            xmin = 15.539000
+            xmax = 16.754000
+            text = "speech"
+        intervals [5]:
+            xmin = 16.754000
+            xmax = 20.011000
+            text = ""
+        intervals [6]:
+            xmin = 20.011000
+            xmax = 20.298000
+            text = "speech"
+        intervals [7]:
+            xmin = 20.298000
+            xmax = 24.314000
+            text = ""
+        intervals [8]:
+            xmin = 24.314000
+            xmax = 25.276000
+            text = "speech"
+        intervals [9]:
+            xmin = 25.276000
+            xmax = 29.579000
+            text = ""
+        intervals [10]:
+            xmin = 29.579000
+            xmax = 33.764000
+            text = "speech"
+        intervals [11]:
+            xmin = 33.764000
+            xmax = 34.979000
+            text = ""
+        intervals [12]:
+            xmin = 34.979000
+            xmax = 37.460000
+            text = "speech"
+        intervals [13]:
+            xmin = 37.460000
+            xmax = 40.278000
+            text = ""
+        intervals [14]:
+            xmin = 40.278000
+            xmax = 40.835000
+            text = "speech"
+        intervals [15]:
+            xmin = 40.835000
+            xmax = 41.830000
+            text = ""
+        intervals [16]:
+            xmin = 41.830000
+            xmax = 42.910000
+            text = "speech"
+        intervals [17]:
+            xmin = 42.910000
+            xmax = 46.049000
+            text = ""
+        intervals [18]:
+            xmin = 46.049000
+            xmax = 46.808000
+            text = "speech"
+        intervals [19]:
+            xmin = 46.808000
+            xmax = 50.825000
+            text = ""
+        intervals [20]:
+            xmin = 50.825000
+            xmax = 51.129000
+            text = "speech"
+        intervals [21]:
+            xmin = 51.129000
+            xmax = 52.090000
+            text = ""
+        intervals [22]:
+            xmin = 52.090000
+            xmax = 54.115000
+            text = "speech"
+        intervals [23]:
+            xmin = 54.115000
+            xmax = 57.777000
+            text = ""
+        intervals [24]:
+            xmin = 57.777000
+            xmax = 59.853000
+            text = "speech"
+        intervals [25]:
+            xmin = 59.853000
+            xmax = 62.182000
+            text = ""
+        intervals [26]:
+            xmin = 62.182000
+            xmax = 68.139000
+            text = "speech"
+        intervals [27]:
+            xmin = 68.139000
+            xmax = 69.033000
+            text = ""
+        intervals [28]:
+            xmin = 69.033000
+            xmax = 69.573000
+            text = "speech"
+        intervals [29]:
+            xmin = 69.573000
+            xmax = 70.079000
+            text = ""
+        intervals [30]:
+            xmin = 70.079000
+            xmax = 72.273000
+            text = "speech"
+        intervals [31]:
+            xmin = 72.273000
+            xmax = 75.091000
+            text = ""
+        intervals [32]:
+            xmin = 75.091000
+            xmax = 76.981000
+            text = "speech"
+        intervals [33]:
+            xmin = 76.981000
+            xmax = 79.208000
+            text = ""
+        intervals [34]:
+            xmin = 79.208000
+            xmax = 80.828000
+            text = "speech"
+        intervals [35]:
+            xmin = 80.828000
+            xmax = 83.174000
+            text = ""
+        intervals [36]:
+            xmin = 83.174000
+            xmax = 87.477000
+            text = "speech"
+        intervals [37]:
+            xmin = 87.477000
+            xmax = 87.764000
+            text = ""
+        intervals [38]:
+            xmin = 87.764000
+            xmax = 90.143000
+            text = "speech"
+        intervals [39]:
+            xmin = 90.143000
+            xmax = 91.882000
+            text = ""
+        intervals [40]:
+            xmin = 91.882000
+            xmax = 92.304000
+            text = "speech"
+        intervals [41]:
+            xmin = 92.304000
+            xmax = 93.502000
+            text = ""
+        intervals [42]:
+            xmin = 93.502000
+            xmax = 94.970000
+            text = "speech"
+        intervals [43]:
+            xmin = 94.970000
+            xmax = 100.657000
+            text = ""
+        intervals [44]:
+            xmin = 100.657000
+            xmax = 101.754000
+            text = "speech"
+        intervals [45]:
+            xmin = 101.754000
+            xmax = 103.272000
+            text = ""
+        intervals [46]:
+            xmin = 103.272000
+            xmax = 104.200000
+            text = "speech"
+        intervals [47]:
+            xmin = 104.200000
+            xmax = 108.149000
+            text = ""
+        intervals [48]:
+            xmin = 108.149000
+            xmax = 109.178000
+            text = "speech"
+        intervals [49]:
+            xmin = 109.178000
+            xmax = 110.647000
+            text = ""
+        intervals [50]:
+            xmin = 110.647000
+            xmax = 111.440000
+            text = "speech"
+        intervals [51]:
+            xmin = 111.440000
+            xmax = 111.659000
+            text = ""
+        intervals [52]:
+            xmin = 111.659000
+            xmax = 113.650000
+            text = "speech"
+        intervals [53]:
+            xmin = 113.650000
+            xmax = 119.337000
+            text = ""
+        intervals [54]:
+            xmin = 119.337000
+            xmax = 119.793000
+            text = "speech"
+        intervals [55]:
+            xmin = 119.793000
+            xmax = 121.565000
+            text = ""
+        intervals [56]:
+            xmin = 121.565000
+            xmax = 124.771000
+            text = "speech"
+        intervals [57]:
+            xmin = 124.771000
+            xmax = 128.804000
+            text = ""
+        intervals [58]:
+            xmin = 128.804000
+            xmax = 130.593000
+            text = "speech"
+        intervals [59]:
+            xmin = 130.593000
+            xmax = 130.863000
+            text = ""
+        intervals [60]:
+            xmin = 130.863000
+            xmax = 132.871000
+            text = "speech"
+        intervals [61]:
+            xmin = 132.871000
+            xmax = 133.934000
+            text = ""
+        intervals [62]:
+            xmin = 133.934000
+            xmax = 135.622000
+            text = "speech"
+        intervals [63]:
+            xmin = 135.622000
+            xmax = 137.461000
+            text = ""
+        intervals [64]:
+            xmin = 137.461000
+            xmax = 139.452000
+            text = "speech"
+        intervals [65]:
+            xmin = 139.452000
+            xmax = 141.157000
+            text = ""
+        intervals [66]:
+            xmin = 141.157000
+            xmax = 143.587000
+            text = "speech"
+        intervals [67]:
+            xmin = 143.587000
+            xmax = 144.160000
+            text = ""
+        intervals [68]:
+            xmin = 144.160000
+            xmax = 149.256000
+            text = "speech"
+        intervals [69]:
+            xmin = 149.256000
+            xmax = 149.577000
+            text = ""
+        intervals [70]:
+            xmin = 149.577000
+            xmax = 149.898000
+            text = "speech"
+        intervals [71]:
+            xmin = 149.898000
+            xmax = 152.378000
+            text = ""
+        intervals [72]:
+            xmin = 152.378000
+            xmax = 155.804000
+            text = "speech"
+        intervals [73]:
+            xmin = 155.804000
+            xmax = 156.817000
+            text = ""
+        intervals [74]:
+            xmin = 156.817000
+            xmax = 159.247000
+            text = "speech"
+        intervals [75]:
+            xmin = 159.247000
+            xmax = 159.820000
+            text = ""
+        intervals [76]:
+            xmin = 159.820000
+            xmax = 159.989000
+            text = "speech"
+        intervals [77]:
+            xmin = 159.989000
+            xmax = 160.546000
+            text = ""
+        intervals [78]:
+            xmin = 160.546000
+            xmax = 162.571000
+            text = "speech"
+        intervals [79]:
+            xmin = 162.571000
+            xmax = 165.271000
+            text = ""
+        intervals [80]:
+            xmin = 165.271000
+            xmax = 168.646000
+            text = "speech"
+        intervals [81]:
+            xmin = 168.646000
+            xmax = 170.873000
+            text = ""
+        intervals [82]:
+            xmin = 170.873000
+            xmax = 175.244000
+            text = "speech"
+        intervals [83]:
+            xmin = 175.244000
+            xmax = 176.898000
+            text = ""
+        intervals [84]:
+            xmin = 176.898000
+            xmax = 178.214000
+            text = "speech"
+        intervals [85]:
+            xmin = 178.214000
+            xmax = 182.500000
+            text = ""
+        intervals [86]:
+            xmin = 182.500000
+            xmax = 185.537000
+            text = "speech"
+        intervals [87]:
+            xmin = 185.537000
+            xmax = 188.693000
+            text = ""
+        intervals [88]:
+            xmin = 188.693000
+            xmax = 189.385000
+            text = "speech"
+        intervals [89]:
+            xmin = 189.385000
+            xmax = 193.317000
+            text = ""
+        intervals [90]:
+            xmin = 193.317000
+            xmax = 194.583000
+            text = "speech"
+        intervals [91]:
+            xmin = 194.583000
+            xmax = 199.493000
+            text = ""
+        intervals [92]:
+            xmin = 199.493000
+            xmax = 200.252000
+            text = "speech"
+        intervals [93]:
+            xmin = 200.252000
+            xmax = 203.999000
+            text = ""
+        intervals [94]:
+            xmin = 203.999000
+            xmax = 209.061000
+            text = "speech"
+        intervals [95]:
+            xmin = 209.061000
+            xmax = 210.142000
+            text = ""
+        intervals [96]:
+            xmin = 210.142000
+            xmax = 210.564000
+            text = "speech"
+        intervals [97]:
+            xmin = 210.564000
+            xmax = 214.799000
+            text = ""
+        intervals [98]:
+            xmin = 214.799000
+            xmax = 215.204000
+            text = "speech"
+        intervals [99]:
+            xmin = 215.204000
+            xmax = 217.162000
+            text = ""
+        intervals [100]:
+            xmin = 217.162000
+            xmax = 218.883000
+            text = "speech"
+        intervals [101]:
+            xmin = 218.883000
+            xmax = 220.537000
+            text = ""
+        intervals [102]:
+            xmin = 220.537000
+            xmax = 223.018000
+            text = "speech"
+        intervals [103]:
+            xmin = 223.018000
+            xmax = 226.966000
+            text = ""
+        intervals [104]:
+            xmin = 226.966000
+            xmax = 227.877000
+            text = "speech"
+        intervals [105]:
+            xmin = 227.877000
+            xmax = 235.454000
+            text = ""
+        intervals [106]:
+            xmin = 235.454000
+            xmax = 235.842000
+            text = "speech"
+        intervals [107]:
+            xmin = 235.842000
+            xmax = 236.129000
+            text = ""
+        intervals [108]:
+            xmin = 236.129000
+            xmax = 237.040000
+            text = "speech"
+        intervals [109]:
+            xmin = 237.040000
+            xmax = 237.412000
+            text = ""
+        intervals [110]:
+            xmin = 237.412000
+            xmax = 238.441000
+            text = "speech"
+        intervals [111]:
+            xmin = 238.441000
+            xmax = 240.196000
+            text = ""
+        intervals [112]:
+            xmin = 240.196000
+            xmax = 242.457000
+            text = "speech"
+        intervals [113]:
+            xmin = 242.457000
+            xmax = 242.778000
+            text = ""
+        intervals [114]:
+            xmin = 242.778000
+            xmax = 245.613000
+            text = "speech"
+        intervals [115]:
+            xmin = 245.613000
+            xmax = 249.494000
+            text = ""
+        intervals [116]:
+            xmin = 249.494000
+            xmax = 249.848000
+            text = "speech"
+        intervals [117]:
+            xmin = 249.848000
+            xmax = 252.700000
+            text = ""
+        intervals [118]:
+            xmin = 252.700000
+            xmax = 255.957000
+            text = "speech"
+        intervals [119]:
+            xmin = 255.957000
+            xmax = 256.919000
+            text = ""
+        intervals [120]:
+            xmin = 256.919000
+            xmax = 258.927000
+            text = "speech"
+        intervals [121]:
+            xmin = 258.927000
+            xmax = 260.918000
+            text = ""
+        intervals [122]:
+            xmin = 260.918000
+            xmax = 263.432000
+            text = "speech"
+        intervals [123]:
+            xmin = 263.432000
+            xmax = 264.361000
+            text = ""
+        intervals [124]:
+            xmin = 264.361000
+            xmax = 264.766000
+            text = "speech"
+        intervals [125]:
+            xmin = 264.766000
+            xmax = 265.947000
+            text = ""
+        intervals [126]:
+            xmin = 265.947000
+            xmax = 266.150000
+            text = "speech"
+        intervals [127]:
+            xmin = 266.150000
+            xmax = 267.702000
+            text = ""
+        intervals [128]:
+            xmin = 267.702000
+            xmax = 268.546000
+            text = "speech"
+        intervals [129]:
+            xmin = 268.546000
+            xmax = 270.689000
+            text = ""
+        intervals [130]:
+            xmin = 270.689000
+            xmax = 272.326000
+            text = "speech"
+        intervals [131]:
+            xmin = 272.326000
+            xmax = 274.705000
+            text = ""
+        intervals [132]:
+            xmin = 274.705000
+            xmax = 275.009000
+            text = "speech"
+        intervals [133]:
+            xmin = 275.009000
+            xmax = 275.887000
+            text = ""
+        intervals [134]:
+            xmin = 275.887000
+            xmax = 279.076000
+            text = "speech"
+        intervals [135]:
+            xmin = 279.076000
+            xmax = 283.193000
+            text = ""
+        intervals [136]:
+            xmin = 283.193000
+            xmax = 284.729000
+            text = "speech"
+        intervals [137]:
+            xmin = 284.729000
+            xmax = 288.239000
+            text = ""
+        intervals [138]:
+            xmin = 288.239000
+            xmax = 288.560000
+            text = "speech"
+        intervals [139]:
+            xmin = 288.560000
+            xmax = 289.218000
+            text = ""
+        intervals [140]:
+            xmin = 289.218000
+            xmax = 290.298000
+            text = "speech"
+        intervals [141]:
+            xmin = 290.298000
+            xmax = 290.872000
+            text = ""
+        intervals [142]:
+            xmin = 290.872000
+            xmax = 293.690000
+            text = "speech"
+        intervals [143]:
+            xmin = 293.690000
+            xmax = 294.905000
+            text = ""
+        intervals [144]:
+            xmin = 294.905000
+            xmax = 295.597000
+            text = "speech"
+        intervals [145]:
+            xmin = 295.597000
+            xmax = 297.318000
+            text = ""
+        intervals [146]:
+            xmin = 297.318000
+            xmax = 299.309000
+            text = "speech"
+        intervals [147]:
+            xmin = 299.309000
+            xmax = 301.317000
+            text = ""
+        intervals [148]:
+            xmin = 301.317000
+            xmax = 303.578000
+            text = "speech"
+        intervals [149]:
+            xmin = 303.578000
+            xmax = 304.743000
+            text = ""
+        intervals [150]:
+            xmin = 304.743000
+            xmax = 306.920000
+            text = "speech"
+        intervals [151]:
+            xmin = 306.920000
+            xmax = 308.017000
+            text = ""
+        intervals [152]:
+            xmin = 308.017000
+            xmax = 308.422000
+            text = "speech"
+        intervals [153]:
+            xmin = 308.422000
+            xmax = 310.042000
+            text = ""
+        intervals [154]:
+            xmin = 310.042000
+            xmax = 311.848000
+            text = "speech"
+        intervals [155]:
+            xmin = 311.848000
+            xmax = 313.315000
+            text = ""
+        intervals [156]:
+            xmin = 313.315000
+            xmax = 317.888000
+            text = "speech"
+        intervals [157]:
+            xmin = 317.888000
+            xmax = 322.360000
+            text = ""
+        intervals [158]:
+            xmin = 322.360000
+            xmax = 323.001000
+            text = "speech"
+        intervals [159]:
+            xmin = 323.001000
+            xmax = 325.600000
+            text = ""
+        intervals [160]:
+            xmin = 325.600000
+            xmax = 326.629000
+            text = "speech"
+        intervals [161]:
+            xmin = 326.629000
+            xmax = 328.385000
+            text = ""
+        intervals [162]:
+            xmin = 328.385000
+            xmax = 332.553000
+            text = "speech"
+        intervals [163]:
+            xmin = 332.553000
+            xmax = 334.595000
+            text = ""
+        intervals [164]:
+            xmin = 334.595000
+            xmax = 335.861000
+            text = "speech"
+        intervals [165]:
+            xmin = 335.861000
+            xmax = 336.164000
+            text = ""
+        intervals [166]:
+            xmin = 336.164000
+            xmax = 336.772000
+            text = "speech"
+        intervals [167]:
+            xmin = 336.772000
+            xmax = 338.341000
+            text = ""
+        intervals [168]:
+            xmin = 338.341000
+            xmax = 341.412000
+            text = "speech"
+        intervals [169]:
+            xmin = 341.412000
+            xmax = 343.471000
+            text = ""
+        intervals [170]:
+            xmin = 343.471000
+            xmax = 343.910000
+            text = "speech"
+        intervals [171]:
+            xmin = 343.910000
+            xmax = 345.496000
+            text = ""
+        intervals [172]:
+            xmin = 345.496000
+            xmax = 345.952000
+            text = "speech"
+        intervals [173]:
+            xmin = 345.952000
+            xmax = 348.989000
+            text = ""
+        intervals [174]:
+            xmin = 348.989000
+            xmax = 349.934000
+            text = "speech"
+        intervals [175]:
+            xmin = 349.934000
+            xmax = 352.263000
+            text = ""
+        intervals [176]:
+            xmin = 352.263000
+            xmax = 352.668000
+            text = "speech"
+        intervals [177]:
+            xmin = 352.668000
+            xmax = 354.119000
+            text = ""
+        intervals [178]:
+            xmin = 354.119000
+            xmax = 356.684000
+            text = "speech"
+        intervals [179]:
+            xmin = 356.684000
+            xmax = 356.887000
+            text = ""
+        intervals [180]:
+            xmin = 356.887000
+            xmax = 357.984000
+            text = "speech"
+        intervals [181]:
+            xmin = 357.984000
+            xmax = 358.540000
+            text = ""
+        intervals [182]:
+            xmin = 358.540000
+            xmax = 359.671000
+            text = "speech"
+        intervals [183]:
+            xmin = 359.671000
+            xmax = 360.970000
+            text = ""
+        intervals [184]:
+            xmin = 360.970000
+            xmax = 363.670000
+            text = "speech"
+        intervals [185]:
+            xmin = 363.670000
+            xmax = 367.147000
+            text = ""
+        intervals [186]:
+            xmin = 367.147000
+            xmax = 369.425000
+            text = "speech"
+        intervals [187]:
+            xmin = 369.425000
+            xmax = 369.644000
+            text = ""
+        intervals [188]:
+            xmin = 369.644000
+            xmax = 369.796000
+            text = "speech"
+        intervals [189]:
+            xmin = 369.796000
+            xmax = 371.315000
+            text = ""
+        intervals [190]:
+            xmin = 371.315000
+            xmax = 372.564000
+            text = "speech"
+        intervals [191]:
+            xmin = 372.564000
+            xmax = 374.285000
+            text = ""
+        intervals [192]:
+            xmin = 374.285000
+            xmax = 375.129000
+            text = "speech"
+        intervals [193]:
+            xmin = 375.129000
+            xmax = 377.828000
+            text = ""
+        intervals [194]:
+            xmin = 377.828000
+            xmax = 379.195000
+            text = "speech"
+        intervals [195]:
+            xmin = 379.195000
+            xmax = 380.782000
+            text = ""
+        intervals [196]:
+            xmin = 380.782000
+            xmax = 381.339000
+            text = "speech"
+        intervals [197]:
+            xmin = 381.339000
+            xmax = 395.716000
+            text = ""
+        intervals [198]:
+            xmin = 395.716000
+            xmax = 396.003000
+            text = "speech"
+        intervals [199]:
+            xmin = 396.003000
+            xmax = 399.175000
+            text = ""
+        intervals [200]:
+            xmin = 399.175000
+            xmax = 399.664000
+            text = "speech"
+        intervals [201]:
+            xmin = 399.664000
+            xmax = 401.015000
+            text = ""
+        intervals [202]:
+            xmin = 401.015000
+            xmax = 403.057000
+            text = "speech"
+        intervals [203]:
+            xmin = 403.057000
+            xmax = 403.934000
+            text = ""
+        intervals [204]:
+            xmin = 403.934000
+            xmax = 405.048000
+            text = "speech"
+        intervals [205]:
+            xmin = 405.048000
+            xmax = 407.883000
+            text = ""
+        intervals [206]:
+            xmin = 407.883000
+            xmax = 408.457000
+            text = "speech"
+        intervals [207]:
+            xmin = 408.457000
+            xmax = 408.710000
+            text = ""
+        intervals [208]:
+            xmin = 408.710000
+            xmax = 412.186000
+            text = "speech"
+        intervals [209]:
+            xmin = 412.186000
+            xmax = 413.806000
+            text = ""
+        intervals [210]:
+            xmin = 413.806000
+            xmax = 414.346000
+            text = "speech"
+        intervals [211]:
+            xmin = 414.346000
+            xmax = 415.679000
+            text = ""
+        intervals [212]:
+            xmin = 415.679000
+            xmax = 417.485000
+            text = "speech"
+        intervals [213]:
+            xmin = 417.485000
+            xmax = 418.666000
+            text = ""
+        intervals [214]:
+            xmin = 418.666000
+            xmax = 422.058000
+            text = "speech"
+        intervals [215]:
+            xmin = 422.058000
+            xmax = 423.492000
+            text = ""
+        intervals [216]:
+            xmin = 423.492000
+            xmax = 424.943000
+            text = "speech"
+        intervals [217]:
+            xmin = 424.943000
+            xmax = 426.952000
+            text = ""
+        intervals [218]:
+            xmin = 426.952000
+            xmax = 428.370000
+            text = "speech"
+        intervals [219]:
+            xmin = 428.370000
+            xmax = 430.630000
+            text = ""
+        intervals [220]:
+            xmin = 430.630000
+            xmax = 431.035000
+            text = "speech"
+        intervals [221]:
+            xmin = 431.035000
+            xmax = 434.157000
+            text = ""
+        intervals [222]:
+            xmin = 434.157000
+            xmax = 437.279000
+            text = "speech"
+        intervals [223]:
+            xmin = 437.279000
+            xmax = 438.207000
+            text = ""
+        intervals [224]:
+            xmin = 438.207000
+            xmax = 440.266000
+            text = "speech"
+        intervals [225]:
+            xmin = 440.266000
+            xmax = 442.628000
+            text = ""
+        intervals [226]:
+            xmin = 442.628000
+            xmax = 445.007000
+            text = "speech"
+        intervals [227]:
+            xmin = 445.007000
+            xmax = 445.430000
+            text = ""
+        intervals [228]:
+            xmin = 445.430000
+            xmax = 446.105000
+            text = "speech"
+        intervals [229]:
+            xmin = 446.105000
+            xmax = 446.493000
+            text = ""
+        intervals [230]:
+            xmin = 446.493000
+            xmax = 448.856000
+            text = "speech"
+        intervals [231]:
+            xmin = 448.856000
+            xmax = 449.699000
+            text = ""
+        intervals [232]:
+            xmin = 449.699000
+            xmax = 450.442000
+            text = "speech"
+        intervals [233]:
+            xmin = 450.442000
+            xmax = 454.154000
+            text = ""
+        intervals [234]:
+            xmin = 454.154000
+            xmax = 456.061000
+            text = "speech"
+        intervals [235]:
+            xmin = 456.061000
+            xmax = 457.040000
+            text = ""
+        intervals [236]:
+            xmin = 457.040000
+            xmax = 458.474000
+            text = "speech"
+        intervals [237]:
+            xmin = 458.474000
+            xmax = 460.668000
+            text = ""
+        intervals [238]:
+            xmin = 460.668000
+            xmax = 462.187000
+            text = "speech"
+        intervals [239]:
+            xmin = 462.187000
+            xmax = 463.435000
+            text = ""
+        intervals [240]:
+            xmin = 463.435000
+            xmax = 464.211000
+            text = "speech"
+        intervals [241]:
+            xmin = 464.211000
+            xmax = 465.207000
+            text = ""
+        intervals [242]:
+            xmin = 465.207000
+            xmax = 465.730000
+            text = "speech"
+        intervals [243]:
+            xmin = 465.730000
+            xmax = 469.105000
+            text = ""
+        intervals [244]:
+            xmin = 469.105000
+            xmax = 469.561000
+            text = "speech"
+        intervals [245]:
+            xmin = 469.561000
+            xmax = 471.620000
+            text = ""
+        intervals [246]:
+            xmin = 471.620000
+            xmax = 472.835000
+            text = "speech"
+        intervals [247]:
+            xmin = 472.835000
+            xmax = 474.505000
+            text = ""
+        intervals [248]:
+            xmin = 474.505000
+            xmax = 475.737000
+            text = "speech"
+        intervals [249]:
+            xmin = 475.737000
+            xmax = 477.830000
+            text = ""
+        intervals [250]:
+            xmin = 477.830000
+            xmax = 481.323000
+            text = "speech"
+        intervals [251]:
+            xmin = 481.323000
+            xmax = 482.588000
+            text = ""
+        intervals [252]:
+            xmin = 482.588000
+            xmax = 484.967000
+            text = "speech"
+        intervals [253]:
+            xmin = 484.967000
+            xmax = 486.706000
+            text = ""
+        intervals [254]:
+            xmin = 486.706000
+            xmax = 488.022000
+            text = "speech"
+        intervals [255]:
+            xmin = 488.022000
+            xmax = 488.360000
+            text = ""
+        intervals [256]:
+            xmin = 488.360000
+            xmax = 489.373000
+            text = "speech"
+        intervals [257]:
+            xmin = 489.373000
+            xmax = 490.688000
+            text = ""
+        intervals [258]:
+            xmin = 490.688000
+            xmax = 491.093000
+            text = "speech"
+        intervals [259]:
+            xmin = 491.093000
+            xmax = 492.545000
+            text = ""
+        intervals [260]:
+            xmin = 492.545000
+            xmax = 495.701000
+            text = "speech"
+        intervals [261]:
+            xmin = 495.701000
+            xmax = 498.485000
+            text = ""
+        intervals [262]:
+            xmin = 498.485000
+            xmax = 499.599000
+            text = "speech"
+        intervals [263]:
+            xmin = 499.599000
+            xmax = 502.163000
+            text = ""
+        intervals [264]:
+            xmin = 502.163000
+            xmax = 502.720000
+            text = "speech"
+        intervals [265]:
+            xmin = 502.720000
+            xmax = 505.910000
+            text = ""
+        intervals [266]:
+            xmin = 505.910000
+            xmax = 506.298000
+            text = "speech"
+        intervals [267]:
+            xmin = 506.298000
+            xmax = 507.412000
+            text = ""
+        intervals [268]:
+            xmin = 507.412000
+            xmax = 508.441000
+            text = "speech"
+        intervals [269]:
+            xmin = 508.441000
+            xmax = 510.685000
+            text = ""
+        intervals [270]:
+            xmin = 510.685000
+            xmax = 511.141000
+            text = "speech"
+        intervals [271]:
+            xmin = 511.141000
+            xmax = 513.250000
+            text = ""
+        intervals [272]:
+            xmin = 513.250000
+            xmax = 515.477000
+            text = "speech"
+        intervals [273]:
+            xmin = 515.477000
+            xmax = 517.739000
+            text = ""
+        intervals [274]:
+            xmin = 517.739000
+            xmax = 518.903000
+            text = "speech"
+        intervals [275]:
+            xmin = 518.903000
+            xmax = 522.278000
+            text = ""
+        intervals [276]:
+            xmin = 522.278000
+            xmax = 522.902000
+            text = "speech"
+        intervals [277]:
+            xmin = 522.902000
+            xmax = 528.640000
+            text = ""
+        intervals [278]:
+            xmin = 528.640000
+            xmax = 528.994000
+            text = "speech"
+        intervals [279]:
+            xmin = 528.994000
+            xmax = 531.509000
+            text = ""
+        intervals [280]:
+            xmin = 531.509000
+            xmax = 532.066000
+            text = "speech"
+        intervals [281]:
+            xmin = 532.066000
+            xmax = 534.293000
+            text = ""
+        intervals [282]:
+            xmin = 534.293000
+            xmax = 534.664000
+            text = "speech"
+        intervals [283]:
+            xmin = 534.664000
+            xmax = 539.069000
+            text = ""
+        intervals [284]:
+            xmin = 539.069000
+            xmax = 539.676000
+            text = "speech"
+        intervals [285]:
+            xmin = 539.676000
+            xmax = 542.377000
+            text = ""
+        intervals [286]:
+            xmin = 542.377000
+            xmax = 542.799000
+            text = "speech"
+        intervals [287]:
+            xmin = 542.799000
+            xmax = 545.093000
+            text = ""
+        intervals [288]:
+            xmin = 545.093000
+            xmax = 546.730000
+            text = "speech"
+        intervals [289]:
+            xmin = 546.730000
+            xmax = 548.249000
+            text = ""
+        intervals [290]:
+            xmin = 548.249000
+            xmax = 549.818000
+            text = "speech"
+        intervals [291]:
+            xmin = 549.818000
+            xmax = 551.303000
+            text = ""
+        intervals [292]:
+            xmin = 551.303000
+            xmax = 555.522000
+            text = "speech"
+        intervals [293]:
+            xmin = 555.522000
+            xmax = 557.632000
+            text = ""
+        intervals [294]:
+            xmin = 557.632000
+            xmax = 558.121000
+            text = "speech"
+        intervals [295]:
+            xmin = 558.121000
+            xmax = 558.897000
+            text = ""
+        intervals [296]:
+            xmin = 558.897000
+            xmax = 562.019000
+            text = "speech"
+        intervals [297]:
+            xmin = 562.019000
+            xmax = 562.964000
+            text = ""
+        intervals [298]:
+            xmin = 562.964000
+            xmax = 563.251000
+            text = "speech"
+        intervals [299]:
+            xmin = 563.251000
+            xmax = 566.002000
+            text = ""
+        intervals [300]:
+            xmin = 566.002000
+            xmax = 568.432000
+            text = "speech"
+        intervals [301]:
+            xmin = 568.432000
+            xmax = 570.777000
+            text = ""
+        intervals [302]:
+            xmin = 570.777000
+            xmax = 572.532000
+            text = "speech"
+        intervals [303]:
+            xmin = 572.532000
+            xmax = 574.810000
+            text = ""
+        intervals [304]:
+            xmin = 574.810000
+            xmax = 575.215000
+            text = "speech"
+        intervals [305]:
+            xmin = 575.215000
+            xmax = 577.628000
+            text = ""
+        intervals [306]:
+            xmin = 577.628000
+            xmax = 577.932000
+            text = "speech"
+        intervals [307]:
+            xmin = 577.932000
+            xmax = 578.506000
+            text = ""
+        intervals [308]:
+            xmin = 578.506000
+            xmax = 580.683000
+            text = "speech"
+        intervals [309]:
+            xmin = 580.683000
+            xmax = 581.628000
+            text = ""
+        intervals [310]:
+            xmin = 581.628000
+            xmax = 585.357000
+            text = "speech"
+        intervals [311]:
+            xmin = 585.357000
+            xmax = 587.602000
+            text = ""
+        intervals [312]:
+            xmin = 587.602000
+            xmax = 587.906000
+            text = "speech"
+        intervals [313]:
+            xmin = 587.906000
+            xmax = 590.285000
+            text = ""
+        intervals [314]:
+            xmin = 590.285000
+            xmax = 590.791000
+            text = "speech"
+        intervals [315]:
+            xmin = 590.791000
+            xmax = 592.664000
+            text = ""
+        intervals [316]:
+            xmin = 592.664000
+            xmax = 593.238000
+            text = "speech"
+        intervals [317]:
+            xmin = 593.238000
+            xmax = 596.225000
+            text = ""
+        intervals [318]:
+            xmin = 596.225000
+            xmax = 596.546000
+            text = "speech"
+        intervals [319]:
+            xmin = 596.546000
+            xmax = 599.700000
+            text = ""
+    item [2]:
+        class = "IntervalTier"
+        name = "Reference speaker 2"
+        xmin = 0
+        xmax = 599.700000
+        intervals: size = 327
+        intervals [1]:
+            xmin = 0.000000
+            xmax = 13.396000
+            text = ""
+        intervals [2]:
+            xmin = 13.396000
+            xmax = 15.725000
+            text = "speech"
+        intervals [3]:
+            xmin = 15.725000
+            xmax = 17.682000
+            text = ""
+        intervals [4]:
+            xmin = 17.682000
+            xmax = 19.741000
+            text = "speech"
+        intervals [5]:
+            xmin = 19.741000
+            xmax = 21.108000
+            text = ""
+        intervals [6]:
+            xmin = 21.108000
+            xmax = 23.774000
+            text = "speech"
+        intervals [7]:
+            xmin = 23.774000
+            xmax = 25.765000
+            text = ""
+        intervals [8]:
+            xmin = 25.765000
+            xmax = 29.511000
+            text = "speech"
+        intervals [9]:
+            xmin = 29.511000
+            xmax = 30.220000
+            text = ""
+        intervals [10]:
+            xmin = 30.220000
+            xmax = 31.064000
+            text = "speech"
+        intervals [11]:
+            xmin = 31.064000
+            xmax = 34.456000
+            text = ""
+        intervals [12]:
+            xmin = 34.456000
+            xmax = 34.709000
+            text = "speech"
+        intervals [13]:
+            xmin = 34.709000
+            xmax = 38.084000
+            text = ""
+        intervals [14]:
+            xmin = 38.084000
+            xmax = 41.915000
+            text = "speech"
+        intervals [15]:
+            xmin = 41.915000
+            xmax = 42.168000
+            text = ""
+        intervals [16]:
+            xmin = 42.168000
+            xmax = 43.079000
+            text = "speech"
+        intervals [17]:
+            xmin = 43.079000
+            xmax = 43.923000
+            text = ""
+        intervals [18]:
+            xmin = 43.923000
+            xmax = 45.374000
+            text = "speech"
+        intervals [19]:
+            xmin = 45.374000
+            xmax = 46.133000
+            text = ""
+        intervals [20]:
+            xmin = 46.133000
+            xmax = 47.550000
+            text = "speech"
+        intervals [21]:
+            xmin = 47.550000
+            xmax = 48.192000
+            text = ""
+        intervals [22]:
+            xmin = 48.192000
+            xmax = 49.761000
+            text = "speech"
+        intervals [23]:
+            xmin = 49.761000
+            xmax = 51.922000
+            text = ""
+        intervals [24]:
+            xmin = 51.922000
+            xmax = 52.665000
+            text = "speech"
+        intervals [25]:
+            xmin = 52.665000
+            xmax = 55.128000
+            text = ""
+        intervals [26]:
+            xmin = 55.128000
+            xmax = 56.512000
+            text = "speech"
+        intervals [27]:
+            xmin = 56.512000
+            xmax = 60.697000
+            text = ""
+        intervals [28]:
+            xmin = 60.697000
+            xmax = 61.828000
+            text = "speech"
+        intervals [29]:
+            xmin = 61.828000
+            xmax = 68.662000
+            text = ""
+        intervals [30]:
+            xmin = 68.662000
+            xmax = 70.383000
+            text = "speech"
+        intervals [31]:
+            xmin = 70.383000
+            xmax = 73.049000
+            text = ""
+        intervals [32]:
+            xmin = 73.049000
+            xmax = 74.703000
+            text = "speech"
+        intervals [33]:
+            xmin = 74.703000
+            xmax = 77.572000
+            text = ""
+        intervals [34]:
+            xmin = 77.572000
+            xmax = 80.086000
+            text = "speech"
+        intervals [35]:
+            xmin = 80.086000
+            xmax = 81.622000
+            text = ""
+        intervals [36]:
+            xmin = 81.622000
+            xmax = 82.668000
+            text = "speech"
+        intervals [37]:
+            xmin = 82.668000
+            xmax = 90.397000
+            text = ""
+        intervals [38]:
+            xmin = 90.397000
+            xmax = 91.899000
+            text = "speech"
+        intervals [39]:
+            xmin = 91.899000
+            xmax = 93.181000
+            text = ""
+        intervals [40]:
+            xmin = 93.181000
+            xmax = 94.784000
+            text = "speech"
+        intervals [41]:
+            xmin = 94.784000
+            xmax = 95.543000
+            text = ""
+        intervals [42]:
+            xmin = 95.543000
+            xmax = 99.880000
+            text = "speech"
+        intervals [43]:
+            xmin = 99.880000
+            xmax = 100.235000
+            text = ""
+        intervals [44]:
+            xmin = 100.235000
+            xmax = 101.235000
+            text = "speech"
+        intervals [45]:
+            xmin = 101.235000
+            xmax = 102.665000
+            text = ""
+        intervals [46]:
+            xmin = 102.665000
+            xmax = 103.053000
+            text = "speech"
+        intervals [47]:
+            xmin = 103.053000
+            xmax = 104.065000
+            text = ""
+        intervals [48]:
+            xmin = 104.065000
+            xmax = 107.693000
+            text = "speech"
+        intervals [49]:
+            xmin = 107.693000
+            xmax = 109.415000
+            text = ""
+        intervals [50]:
+            xmin = 109.415000
+            xmax = 109.719000
+            text = "speech"
+        intervals [51]:
+            xmin = 109.719000
+            xmax = 111.119000
+            text = ""
+        intervals [52]:
+            xmin = 111.119000
+            xmax = 111.591000
+            text = "speech"
+        intervals [53]:
+            xmin = 111.591000
+            xmax = 114.460000
+            text = ""
+        intervals [54]:
+            xmin = 114.460000
+            xmax = 119.658000
+            text = "speech"
+        intervals [55]:
+            xmin = 119.658000
+            xmax = 120.704000
+            text = ""
+        intervals [56]:
+            xmin = 120.704000
+            xmax = 121.818000
+            text = "speech"
+        intervals [57]:
+            xmin = 121.818000
+            xmax = 126.205000
+            text = ""
+        intervals [58]:
+            xmin = 126.205000
+            xmax = 128.196000
+            text = "speech"
+        intervals [59]:
+            xmin = 128.196000
+            xmax = 131.774000
+            text = ""
+        intervals [60]:
+            xmin = 131.774000
+            xmax = 135.368000
+            text = "speech"
+        intervals [61]:
+            xmin = 135.368000
+            xmax = 136.617000
+            text = ""
+        intervals [62]:
+            xmin = 136.617000
+            xmax = 137.106000
+            text = "speech"
+        intervals [63]:
+            xmin = 137.106000
+            xmax = 140.347000
+            text = ""
+        intervals [64]:
+            xmin = 140.347000
+            xmax = 140.769000
+            text = "speech"
+        intervals [65]:
+            xmin = 140.769000
+            xmax = 147.164000
+            text = ""
+        intervals [66]:
+            xmin = 147.164000
+            xmax = 149.088000
+            text = "speech"
+        intervals [67]:
+            xmin = 149.088000
+            xmax = 150.691000
+            text = ""
+        intervals [68]:
+            xmin = 150.691000
+            xmax = 152.412000
+            text = "speech"
+        intervals [69]:
+            xmin = 152.412000
+            xmax = 156.665000
+            text = ""
+        intervals [70]:
+            xmin = 156.665000
+            xmax = 156.969000
+            text = "speech"
+        intervals [71]:
+            xmin = 156.969000
+            xmax = 159.415000
+            text = ""
+        intervals [72]:
+            xmin = 159.415000
+            xmax = 160.444000
+            text = "speech"
+        intervals [73]:
+            xmin = 160.444000
+            xmax = 163.398000
+            text = ""
+        intervals [74]:
+            xmin = 163.398000
+            xmax = 165.254000
+            text = "speech"
+        intervals [75]:
+            xmin = 165.254000
+            xmax = 169.557000
+            text = ""
+        intervals [76]:
+            xmin = 169.557000
+            xmax = 170.603000
+            text = "speech"
+        intervals [77]:
+            xmin = 170.603000
+            xmax = 174.772000
+            text = ""
+        intervals [78]:
+            xmin = 174.772000
+            xmax = 175.109000
+            text = "speech"
+        intervals [79]:
+            xmin = 175.109000
+            xmax = 176.054000
+            text = ""
+        intervals [80]:
+            xmin = 176.054000
+            xmax = 176.510000
+            text = "speech"
+        intervals [81]:
+            xmin = 176.510000
+            xmax = 179.142000
+            text = ""
+        intervals [82]:
+            xmin = 179.142000
+            xmax = 182.298000
+            text = "speech"
+        intervals [83]:
+            xmin = 182.298000
+            xmax = 186.770000
+            text = ""
+        intervals [84]:
+            xmin = 186.770000
+            xmax = 188.272000
+            text = "speech"
+        intervals [85]:
+            xmin = 188.272000
+            xmax = 190.195000
+            text = ""
+        intervals [86]:
+            xmin = 190.195000
+            xmax = 192.473000
+            text = "speech"
+        intervals [87]:
+            xmin = 192.473000
+            xmax = 195.612000
+            text = ""
+        intervals [88]:
+            xmin = 195.612000
+            xmax = 199.004000
+            text = "speech"
+        intervals [89]:
+            xmin = 199.004000
+            xmax = 200.472000
+            text = ""
+        intervals [90]:
+            xmin = 200.472000
+            xmax = 204.488000
+            text = "speech"
+        intervals [91]:
+            xmin = 204.488000
+            xmax = 205.045000
+            text = ""
+        intervals [92]:
+            xmin = 205.045000
+            xmax = 205.501000
+            text = "speech"
+        intervals [93]:
+            xmin = 205.501000
+            xmax = 210.023000
+            text = ""
+        intervals [94]:
+            xmin = 210.023000
+            xmax = 214.107000
+            text = "speech"
+        intervals [95]:
+            xmin = 214.107000
+            xmax = 214.580000
+            text = ""
+        intervals [96]:
+            xmin = 214.580000
+            xmax = 215.913000
+            text = "speech"
+        intervals [97]:
+            xmin = 215.913000
+            xmax = 216.824000
+            text = ""
+        intervals [98]:
+            xmin = 216.824000
+            xmax = 217.752000
+            text = "speech"
+        intervals [99]:
+            xmin = 217.752000
+            xmax = 219.878000
+            text = ""
+        intervals [100]:
+            xmin = 219.878000
+            xmax = 220.215000
+            text = "speech"
+        intervals [101]:
+            xmin = 220.215000
+            xmax = 223.810000
+            text = ""
+        intervals [102]:
+            xmin = 223.810000
+            xmax = 225.649000
+            text = "speech"
+        intervals [103]:
+            xmin = 225.649000
+            xmax = 226.223000
+            text = ""
+        intervals [104]:
+            xmin = 226.223000
+            xmax = 226.544000
+            text = "speech"
+        intervals [105]:
+            xmin = 226.544000
+            xmax = 228.974000
+            text = ""
+        intervals [106]:
+            xmin = 228.974000
+            xmax = 230.729000
+            text = "speech"
+        intervals [107]:
+            xmin = 230.729000
+            xmax = 231.623000
+            text = ""
+        intervals [108]:
+            xmin = 231.623000
+            xmax = 234.475000
+            text = "speech"
+        intervals [109]:
+            xmin = 234.475000
+            xmax = 236.078000
+            text = ""
+        intervals [110]:
+            xmin = 236.078000
+            xmax = 236.382000
+            text = "speech"
+        intervals [111]:
+            xmin = 236.382000
+            xmax = 238.103000
+            text = ""
+        intervals [112]:
+            xmin = 238.103000
+            xmax = 239.672000
+            text = "speech"
+        intervals [113]:
+            xmin = 239.672000
+            xmax = 241.462000
+            text = ""
+        intervals [114]:
+            xmin = 241.462000
+            xmax = 242.458000
+            text = "speech"
+        intervals [115]:
+            xmin = 242.458000
+            xmax = 245.427000
+            text = ""
+        intervals [116]:
+            xmin = 245.427000
+            xmax = 247.520000
+            text = "speech"
+        intervals [117]:
+            xmin = 247.520000
+            xmax = 249.511000
+            text = ""
+        intervals [118]:
+            xmin = 249.511000
+            xmax = 251.047000
+            text = "speech"
+        intervals [119]:
+            xmin = 251.047000
+            xmax = 254.253000
+            text = ""
+        intervals [120]:
+            xmin = 254.253000
+            xmax = 255.941000
+            text = "speech"
+        intervals [121]:
+            xmin = 255.941000
+            xmax = 259.315000
+            text = ""
+        intervals [122]:
+            xmin = 259.315000
+            xmax = 260.733000
+            text = "speech"
+        intervals [123]:
+            xmin = 260.733000
+            xmax = 262.454000
+            text = ""
+        intervals [124]:
+            xmin = 262.454000
+            xmax = 263.416000
+            text = "speech"
+        intervals [125]:
+            xmin = 263.416000
+            xmax = 265.610000
+            text = ""
+        intervals [126]:
+            xmin = 265.610000
+            xmax = 266.876000
+            text = "speech"
+        intervals [127]:
+            xmin = 266.876000
+            xmax = 269.440000
+            text = ""
+        intervals [128]:
+            xmin = 269.440000
+            xmax = 269.845000
+            text = "speech"
+        intervals [129]:
+            xmin = 269.845000
+            xmax = 273.035000
+            text = ""
+        intervals [130]:
+            xmin = 273.035000
+            xmax = 273.929000
+            text = "speech"
+        intervals [131]:
+            xmin = 273.929000
+            xmax = 275.735000
+            text = ""
+        intervals [132]:
+            xmin = 275.735000
+            xmax = 276.410000
+            text = "speech"
+        intervals [133]:
+            xmin = 276.410000
+            xmax = 279.565000
+            text = ""
+        intervals [134]:
+            xmin = 279.565000
+            xmax = 279.987000
+            text = "speech"
+        intervals [135]:
+            xmin = 279.987000
+            xmax = 280.460000
+            text = ""
+        intervals [136]:
+            xmin = 280.460000
+            xmax = 281.270000
+            text = "speech"
+        intervals [137]:
+            xmin = 281.270000
+            xmax = 285.202000
+            text = ""
+        intervals [138]:
+            xmin = 285.202000
+            xmax = 286.957000
+            text = "speech"
+        intervals [139]:
+            xmin = 286.957000
+            xmax = 289.100000
+            text = ""
+        intervals [140]:
+            xmin = 289.100000
+            xmax = 290.838000
+            text = "speech"
+        intervals [141]:
+            xmin = 290.838000
+            xmax = 292.880000
+            text = ""
+        intervals [142]:
+            xmin = 292.880000
+            xmax = 294.146000
+            text = "speech"
+        intervals [143]:
+            xmin = 294.146000
+            xmax = 295.951000
+            text = ""
+        intervals [144]:
+            xmin = 295.951000
+            xmax = 297.234000
+            text = "speech"
+        intervals [145]:
+            xmin = 297.234000
+            xmax = 300.187000
+            text = ""
+        intervals [146]:
+            xmin = 300.187000
+            xmax = 300.778000
+            text = "speech"
+        intervals [147]:
+            xmin = 300.778000
+            xmax = 304.490000
+            text = ""
+        intervals [148]:
+            xmin = 304.490000
+            xmax = 304.794000
+            text = "speech"
+        intervals [149]:
+            xmin = 304.794000
+            xmax = 307.409000
+            text = ""
+        intervals [150]:
+            xmin = 307.409000
+            xmax = 310.902000
+            text = "speech"
+        intervals [151]:
+            xmin = 310.902000
+            xmax = 311.476000
+            text = ""
+        intervals [152]:
+            xmin = 311.476000
+            xmax = 312.860000
+            text = "speech"
+        intervals [153]:
+            xmin = 312.860000
+            xmax = 318.293000
+            text = ""
+        intervals [154]:
+            xmin = 318.293000
+            xmax = 321.398000
+            text = "speech"
+        intervals [155]:
+            xmin = 321.398000
+            xmax = 323.997000
+            text = ""
+        intervals [156]:
+            xmin = 323.997000
+            xmax = 325.330000
+            text = "speech"
+        intervals [157]:
+            xmin = 325.330000
+            xmax = 326.714000
+            text = ""
+        intervals [158]:
+            xmin = 326.714000
+            xmax = 329.195000
+            text = "speech"
+        intervals [159]:
+            xmin = 329.195000
+            xmax = 332.958000
+            text = ""
+        intervals [160]:
+            xmin = 332.958000
+            xmax = 334.274000
+            text = "speech"
+        intervals [161]:
+            xmin = 334.274000
+            xmax = 336.535000
+            text = ""
+        intervals [162]:
+            xmin = 336.535000
+            xmax = 336.889000
+            text = "speech"
+        intervals [163]:
+            xmin = 336.889000
+            xmax = 337.160000
+            text = ""
+        intervals [164]:
+            xmin = 337.160000
+            xmax = 338.746000
+            text = "speech"
+        intervals [165]:
+            xmin = 338.746000
+            xmax = 342.357000
+            text = ""
+        intervals [166]:
+            xmin = 342.357000
+            xmax = 343.015000
+            text = "speech"
+        intervals [167]:
+            xmin = 343.015000
+            xmax = 343.910000
+            text = ""
+        intervals [168]:
+            xmin = 343.910000
+            xmax = 344.939000
+            text = "speech"
+        intervals [169]:
+            xmin = 344.939000
+            xmax = 347.150000
+            text = ""
+        intervals [170]:
+            xmin = 347.150000
+            xmax = 348.854000
+            text = "speech"
+        intervals [171]:
+            xmin = 348.854000
+            xmax = 349.090000
+            text = ""
+        intervals [172]:
+            xmin = 349.090000
+            xmax = 349.731000
+            text = "speech"
+        intervals [173]:
+            xmin = 349.731000
+            xmax = 350.761000
+            text = ""
+        intervals [174]:
+            xmin = 350.761000
+            xmax = 351.335000
+            text = "speech"
+        intervals [175]:
+            xmin = 351.335000
+            xmax = 353.140000
+            text = ""
+        intervals [176]:
+            xmin = 353.140000
+            xmax = 353.511000
+            text = "speech"
+        intervals [177]:
+            xmin = 353.511000
+            xmax = 354.794000
+            text = ""
+        intervals [178]:
+            xmin = 354.794000
+            xmax = 355.402000
+            text = "speech"
+        intervals [179]:
+            xmin = 355.402000
+            xmax = 356.363000
+            text = ""
+        intervals [180]:
+            xmin = 356.363000
+            xmax = 356.650000
+            text = "speech"
+        intervals [181]:
+            xmin = 356.650000
+            xmax = 359.384000
+            text = ""
+        intervals [182]:
+            xmin = 359.384000
+            xmax = 360.734000
+            text = "speech"
+        intervals [183]:
+            xmin = 360.734000
+            xmax = 362.928000
+            text = ""
+        intervals [184]:
+            xmin = 362.928000
+            xmax = 363.468000
+            text = "speech"
+        intervals [185]:
+            xmin = 363.468000
+            xmax = 364.177000
+            text = ""
+        intervals [186]:
+            xmin = 364.177000
+            xmax = 365.915000
+            text = "speech"
+        intervals [187]:
+            xmin = 365.915000
+            xmax = 366.117000
+            text = ""
+        intervals [188]:
+            xmin = 366.117000
+            xmax = 366.657000
+            text = "speech"
+        intervals [189]:
+            xmin = 366.657000
+            xmax = 367.636000
+            text = ""
+        intervals [190]:
+            xmin = 367.636000
+            xmax = 369.121000
+            text = "speech"
+        intervals [191]:
+            xmin = 369.121000
+            xmax = 369.273000
+            text = ""
+        intervals [192]:
+            xmin = 369.273000
+            xmax = 370.319000
+            text = "speech"
+        intervals [193]:
+            xmin = 370.319000
+            xmax = 372.023000
+            text = ""
+        intervals [194]:
+            xmin = 372.023000
+            xmax = 373.103000
+            text = "speech"
+        intervals [195]:
+            xmin = 373.103000
+            xmax = 373.390000
+            text = ""
+        intervals [196]:
+            xmin = 373.390000
+            xmax = 373.626000
+            text = "speech"
+        intervals [197]:
+            xmin = 373.626000
+            xmax = 376.242000
+            text = ""
+        intervals [198]:
+            xmin = 376.242000
+            xmax = 377.288000
+            text = "speech"
+        intervals [199]:
+            xmin = 377.288000
+            xmax = 378.520000
+            text = ""
+        intervals [200]:
+            xmin = 378.520000
+            xmax = 380.258000
+            text = "speech"
+        intervals [201]:
+            xmin = 380.258000
+            xmax = 381.710000
+            text = ""
+        intervals [202]:
+            xmin = 381.710000
+            xmax = 385.777000
+            text = "speech"
+        intervals [203]:
+            xmin = 385.777000
+            xmax = 388.156000
+            text = ""
+        intervals [204]:
+            xmin = 388.156000
+            xmax = 389.455000
+            text = "speech"
+        intervals [205]:
+            xmin = 389.455000
+            xmax = 390.907000
+            text = ""
+        intervals [206]:
+            xmin = 390.907000
+            xmax = 392.105000
+            text = "speech"
+        intervals [207]:
+            xmin = 392.105000
+            xmax = 393.691000
+            text = ""
+        intervals [208]:
+            xmin = 393.691000
+            xmax = 395.125000
+            text = "speech"
+        intervals [209]:
+            xmin = 395.125000
+            xmax = 396.813000
+            text = ""
+        intervals [210]:
+            xmin = 396.813000
+            xmax = 398.062000
+            text = "speech"
+        intervals [211]:
+            xmin = 398.062000
+            xmax = 401.437000
+            text = ""
+        intervals [212]:
+            xmin = 401.437000
+            xmax = 402.095000
+            text = "speech"
+        intervals [213]:
+            xmin = 402.095000
+            xmax = 403.343000
+            text = ""
+        intervals [214]:
+            xmin = 403.343000
+            xmax = 403.562000
+            text = "speech"
+        intervals [215]:
+            xmin = 403.562000
+            xmax = 406.246000
+            text = ""
+        intervals [216]:
+            xmin = 406.246000
+            xmax = 407.393000
+            text = "speech"
+        intervals [217]:
+            xmin = 407.393000
+            xmax = 411.460000
+            text = ""
+        intervals [218]:
+            xmin = 411.460000
+            xmax = 413.451000
+            text = "speech"
+        intervals [219]:
+            xmin = 413.451000
+            xmax = 414.987000
+            text = ""
+        intervals [220]:
+            xmin = 414.987000
+            xmax = 416.101000
+            text = "speech"
+        intervals [221]:
+            xmin = 416.101000
+            xmax = 418.447000
+            text = ""
+        intervals [222]:
+            xmin = 418.447000
+            xmax = 418.768000
+            text = "speech"
+        intervals [223]:
+            xmin = 418.768000
+            xmax = 422.851000
+            text = ""
+        intervals [224]:
+            xmin = 422.851000
+            xmax = 423.897000
+            text = "speech"
+        intervals [225]:
+            xmin = 423.897000
+            xmax = 426.007000
+            text = ""
+        intervals [226]:
+            xmin = 426.007000
+            xmax = 426.294000
+            text = "speech"
+        intervals [227]:
+            xmin = 426.294000
+            xmax = 429.247000
+            text = ""
+        intervals [228]:
+            xmin = 429.247000
+            xmax = 430.006000
+            text = "speech"
+        intervals [229]:
+            xmin = 430.006000
+            xmax = 431.710000
+            text = ""
+        intervals [230]:
+            xmin = 431.710000
+            xmax = 432.571000
+            text = "speech"
+        intervals [231]:
+            xmin = 432.571000
+            xmax = 432.875000
+            text = ""
+        intervals [232]:
+            xmin = 432.875000
+            xmax = 433.246000
+            text = "speech"
+        intervals [233]:
+            xmin = 433.246000
+            xmax = 436.655000
+            text = ""
+        intervals [234]:
+            xmin = 436.655000
+            xmax = 436.908000
+            text = "speech"
+        intervals [235]:
+            xmin = 436.908000
+            xmax = 437.971000
+            text = ""
+        intervals [236]:
+            xmin = 437.971000
+            xmax = 438.275000
+            text = "speech"
+        intervals [237]:
+            xmin = 438.275000
+            xmax = 441.110000
+            text = ""
+        intervals [238]:
+            xmin = 441.110000
+            xmax = 441.751000
+            text = "speech"
+        intervals [239]:
+            xmin = 441.751000
+            xmax = 444.080000
+            text = ""
+        intervals [240]:
+            xmin = 444.080000
+            xmax = 444.974000
+            text = "speech"
+        intervals [241]:
+            xmin = 444.974000
+            xmax = 453.226000
+            text = ""
+        intervals [242]:
+            xmin = 453.226000
+            xmax = 453.715000
+            text = "speech"
+        intervals [243]:
+            xmin = 453.715000
+            xmax = 456.685000
+            text = ""
+        intervals [244]:
+            xmin = 456.685000
+            xmax = 457.174000
+            text = "speech"
+        intervals [245]:
+            xmin = 457.174000
+            xmax = 459.352000
+            text = ""
+        intervals [246]:
+            xmin = 459.352000
+            xmax = 459.706000
+            text = "speech"
+        intervals [247]:
+            xmin = 459.706000
+            xmax = 462.575000
+            text = ""
+        intervals [248]:
+            xmin = 462.575000
+            xmax = 464.617000
+            text = "speech"
+        intervals [249]:
+            xmin = 464.617000
+            xmax = 467.131000
+            text = ""
+        intervals [250]:
+            xmin = 467.131000
+            xmax = 468.346000
+            text = "speech"
+        intervals [251]:
+            xmin = 468.346000
+            xmax = 473.476000
+            text = ""
+        intervals [252]:
+            xmin = 473.476000
+            xmax = 473.746000
+            text = "speech"
+        intervals [253]:
+            xmin = 473.746000
+            xmax = 476.345000
+            text = ""
+        intervals [254]:
+            xmin = 476.345000
+            xmax = 476.969000
+            text = "speech"
+        intervals [255]:
+            xmin = 476.969000
+            xmax = 482.065000
+            text = ""
+        intervals [256]:
+            xmin = 482.065000
+            xmax = 484.512000
+            text = "speech"
+        intervals [257]:
+            xmin = 484.512000
+            xmax = 485.390000
+            text = ""
+        intervals [258]:
+            xmin = 485.390000
+            xmax = 485.964000
+            text = "speech"
+        intervals [259]:
+            xmin = 485.964000
+            xmax = 489.997000
+            text = ""
+        intervals [260]:
+            xmin = 489.997000
+            xmax = 492.697000
+            text = "speech"
+        intervals [261]:
+            xmin = 492.697000
+            xmax = 496.865000
+            text = ""
+        intervals [262]:
+            xmin = 496.865000
+            xmax = 497.388000
+            text = "speech"
+        intervals [263]:
+            xmin = 497.388000
+            xmax = 499.362000
+            text = ""
+        intervals [264]:
+            xmin = 499.362000
+            xmax = 501.168000
+            text = "speech"
+        intervals [265]:
+            xmin = 501.168000
+            xmax = 501.708000
+            text = ""
+        intervals [266]:
+            xmin = 501.708000
+            xmax = 503.328000
+            text = "speech"
+        intervals [267]:
+            xmin = 503.328000
+            xmax = 503.480000
+            text = ""
+        intervals [268]:
+            xmin = 503.480000
+            xmax = 504.805000
+            text = "speech"
+        intervals [269]:
+            xmin = 504.805000
+            xmax = 507.648000
+            text = ""
+        intervals [270]:
+            xmin = 507.648000
+            xmax = 507.935000
+            text = "speech"
+        intervals [271]:
+            xmin = 507.935000
+            xmax = 509.099000
+            text = ""
+        intervals [272]:
+            xmin = 509.099000
+            xmax = 509.875000
+            text = "speech"
+        intervals [273]:
+            xmin = 509.875000
+            xmax = 511.107000
+            text = ""
+        intervals [274]:
+            xmin = 511.107000
+            xmax = 512.373000
+            text = "speech"
+        intervals [275]:
+            xmin = 512.373000
+            xmax = 515.748000
+            text = ""
+        intervals [276]:
+            xmin = 515.748000
+            xmax = 518.718000
+            text = "speech"
+        intervals [277]:
+            xmin = 518.718000
+            xmax = 519.359000
+            text = ""
+        intervals [278]:
+            xmin = 519.359000
+            xmax = 520.962000
+            text = "speech"
+        intervals [279]:
+            xmin = 520.962000
+            xmax = 523.409000
+            text = ""
+        intervals [280]:
+            xmin = 523.409000
+            xmax = 524.185000
+            text = "speech"
+        intervals [281]:
+            xmin = 524.185000
+            xmax = 524.860000
+            text = ""
+        intervals [282]:
+            xmin = 524.860000
+            xmax = 525.214000
+            text = "speech"
+        intervals [283]:
+            xmin = 525.214000
+            xmax = 526.447000
+            text = ""
+        intervals [284]:
+            xmin = 526.447000
+            xmax = 527.765000
+            text = "speech"
+        intervals [285]:
+            xmin = 527.765000
+            xmax = 529.535000
+            text = ""
+        intervals [286]:
+            xmin = 529.535000
+            xmax = 529.974000
+            text = "speech"
+        intervals [287]:
+            xmin = 529.974000
+            xmax = 532.960000
+            text = ""
+        intervals [288]:
+            xmin = 532.960000
+            xmax = 533.230000
+            text = "speech"
+        intervals [289]:
+            xmin = 533.230000
+            xmax = 535.458000
+            text = ""
+        intervals [290]:
+            xmin = 535.458000
+            xmax = 535.947000
+            text = "speech"
+        intervals [291]:
+            xmin = 535.947000
+            xmax = 536.251000
+            text = ""
+        intervals [292]:
+            xmin = 536.251000
+            xmax = 538.394000
+            text = "speech"
+        intervals [293]:
+            xmin = 538.394000
+            xmax = 540.115000
+            text = ""
+        intervals [294]:
+            xmin = 540.115000
+            xmax = 541.431000
+            text = "speech"
+        intervals [295]:
+            xmin = 541.431000
+            xmax = 544.418000
+            text = ""
+        intervals [296]:
+            xmin = 544.418000
+            xmax = 546.122000
+            text = "speech"
+        intervals [297]:
+            xmin = 546.122000
+            xmax = 547.220000
+            text = ""
+        intervals [298]:
+            xmin = 547.220000
+            xmax = 547.524000
+            text = "speech"
+        intervals [299]:
+            xmin = 547.524000
+            xmax = 550.105000
+            text = ""
+        intervals [300]:
+            xmin = 550.105000
+            xmax = 552.181000
+            text = "speech"
+        intervals [301]:
+            xmin = 552.181000
+            xmax = 554.543000
+            text = ""
+        intervals [302]:
+            xmin = 554.543000
+            xmax = 554.914000
+            text = "speech"
+        intervals [303]:
+            xmin = 554.914000
+            xmax = 555.235000
+            text = ""
+        intervals [304]:
+            xmin = 555.235000
+            xmax = 556.889000
+            text = "speech"
+        intervals [305]:
+            xmin = 556.889000
+            xmax = 562.373000
+            text = ""
+        intervals [306]:
+            xmin = 562.373000
+            xmax = 564.955000
+            text = "speech"
+        intervals [307]:
+            xmin = 564.955000
+            xmax = 566.390000
+            text = ""
+        intervals [308]:
+            xmin = 566.390000
+            xmax = 570.811000
+            text = "speech"
+        intervals [309]:
+            xmin = 570.811000
+            xmax = 573.022000
+            text = ""
+        intervals [310]:
+            xmin = 573.022000
+            xmax = 574.136000
+            text = "speech"
+        intervals [311]:
+            xmin = 574.136000
+            xmax = 575.468000
+            text = ""
+        intervals [312]:
+            xmin = 575.468000
+            xmax = 576.565000
+            text = "speech"
+        intervals [313]:
+            xmin = 576.565000
+            xmax = 576.920000
+            text = ""
+        intervals [314]:
+            xmin = 576.920000
+            xmax = 577.932000
+            text = "speech"
+        intervals [315]:
+            xmin = 577.932000
+            xmax = 578.725000
+            text = ""
+        intervals [316]:
+            xmin = 578.725000
+            xmax = 579.670000
+            text = "speech"
+        intervals [317]:
+            xmin = 579.670000
+            xmax = 581.071000
+            text = ""
+        intervals [318]:
+            xmin = 581.071000
+            xmax = 581.341000
+            text = "speech"
+        intervals [319]:
+            xmin = 581.341000
+            xmax = 585.340000
+            text = ""
+        intervals [320]:
+            xmin = 585.340000
+            xmax = 589.559000
+            text = "speech"
+        intervals [321]:
+            xmin = 589.559000
+            xmax = 589.745000
+            text = ""
+        intervals [322]:
+            xmin = 589.745000
+            xmax = 592.115000
+            text = "speech"
+        intervals [323]:
+            xmin = 592.115000
+            xmax = 593.980000
+            text = ""
+        intervals [324]:
+            xmin = 593.980000
+            xmax = 595.094000
+            text = "speech"
+        intervals [325]:
+            xmin = 595.094000
+            xmax = 597.018000
+            text = ""
+        intervals [326]:
+            xmin = 597.018000
+            xmax = 599.465000
+            text = "speech"
+        intervals [327]:
+            xmin = 599.465000
+            xmax = 599.700000
+            text = ""
+    item [3]:
+        class = "IntervalTier"
+        name = "Fine-tune speaker 1"
+        xmin = 0
+        xmax = 599.700000
+        intervals: size = 493
+        intervals [1]:
+            xmin = 0.000000
+            xmax = 12.198000
+            text = ""
+        intervals [2]:
+            xmin = 12.198000
+            xmax = 12.552000
+            text = "SPEAKER_00"
+        intervals [3]:
+            xmin = 12.552000
+            xmax = 13.413000
+            text = ""
+        intervals [4]:
+            xmin = 13.413000
+            xmax = 13.784000
+            text = "SPEAKER_00"
+        intervals [5]:
+            xmin = 13.784000
+            xmax = 13.970000
+            text = ""
+        intervals [6]:
+            xmin = 13.970000
+            xmax = 15.151000
+            text = "SPEAKER_00"
+        intervals [7]:
+            xmin = 15.151000
+            xmax = 15.505000
+            text = ""
+        intervals [8]:
+            xmin = 15.505000
+            xmax = 16.787000
+            text = "SPEAKER_00"
+        intervals [9]:
+            xmin = 16.787000
+            xmax = 17.665000
+            text = ""
+        intervals [10]:
+            xmin = 17.665000
+            xmax = 19.757000
+            text = "SPEAKER_00"
+        intervals [11]:
+            xmin = 19.757000
+            xmax = 20.028000
+            text = ""
+        intervals [12]:
+            xmin = 20.028000
+            xmax = 20.517000
+            text = "SPEAKER_00"
+        intervals [13]:
+            xmin = 20.517000
+            xmax = 21.108000
+            text = ""
+        intervals [14]:
+            xmin = 21.108000
+            xmax = 23.741000
+            text = "SPEAKER_00"
+        intervals [15]:
+            xmin = 23.741000
+            xmax = 24.331000
+            text = ""
+        intervals [16]:
+            xmin = 24.331000
+            xmax = 25.259000
+            text = "SPEAKER_00"
+        intervals [17]:
+            xmin = 25.259000
+            xmax = 25.782000
+            text = ""
+        intervals [18]:
+            xmin = 25.782000
+            xmax = 33.713000
+            text = "SPEAKER_00"
+        intervals [19]:
+            xmin = 33.713000
+            xmax = 34.439000
+            text = ""
+        intervals [20]:
+            xmin = 34.439000
+            xmax = 34.726000
+            text = "SPEAKER_00"
+        intervals [21]:
+            xmin = 34.726000
+            xmax = 34.962000
+            text = ""
+        intervals [22]:
+            xmin = 34.962000
+            xmax = 37.443000
+            text = "SPEAKER_00"
+        intervals [23]:
+            xmin = 37.443000
+            xmax = 38.084000
+            text = ""
+        intervals [24]:
+            xmin = 38.084000
+            xmax = 43.062000
+            text = "SPEAKER_00"
+        intervals [25]:
+            xmin = 43.062000
+            xmax = 43.940000
+            text = ""
+        intervals [26]:
+            xmin = 43.940000
+            xmax = 45.357000
+            text = "SPEAKER_00"
+        intervals [27]:
+            xmin = 45.357000
+            xmax = 46.150000
+            text = ""
+        intervals [28]:
+            xmin = 46.150000
+            xmax = 47.618000
+            text = "SPEAKER_00"
+        intervals [29]:
+            xmin = 47.618000
+            xmax = 47.973000
+            text = ""
+        intervals [30]:
+            xmin = 47.973000
+            xmax = 48.024000
+            text = "SPEAKER_00"
+        intervals [31]:
+            xmin = 48.024000
+            xmax = 48.209000
+            text = ""
+        intervals [32]:
+            xmin = 48.209000
+            xmax = 49.711000
+            text = "SPEAKER_00"
+        intervals [33]:
+            xmin = 49.711000
+            xmax = 50.808000
+            text = ""
+        intervals [34]:
+            xmin = 50.808000
+            xmax = 51.196000
+            text = "SPEAKER_00"
+        intervals [35]:
+            xmin = 51.196000
+            xmax = 51.922000
+            text = ""
+        intervals [36]:
+            xmin = 51.922000
+            xmax = 54.150000
+            text = "SPEAKER_00"
+        intervals [37]:
+            xmin = 54.150000
+            xmax = 55.128000
+            text = ""
+        intervals [38]:
+            xmin = 55.128000
+            xmax = 56.647000
+            text = "SPEAKER_00"
+        intervals [39]:
+            xmin = 56.647000
+            xmax = 57.760000
+            text = ""
+        intervals [40]:
+            xmin = 57.760000
+            xmax = 59.802000
+            text = "SPEAKER_00"
+        intervals [41]:
+            xmin = 59.802000
+            xmax = 60.713000
+            text = ""
+        intervals [42]:
+            xmin = 60.713000
+            xmax = 61.894000
+            text = "SPEAKER_00"
+        intervals [43]:
+            xmin = 61.894000
+            xmax = 62.165000
+            text = ""
+        intervals [44]:
+            xmin = 62.165000
+            xmax = 68.206000
+            text = "SPEAKER_00"
+        intervals [45]:
+            xmin = 68.206000
+            xmax = 68.763000
+            text = ""
+        intervals [46]:
+            xmin = 68.763000
+            xmax = 72.307000
+            text = "SPEAKER_00"
+        intervals [47]:
+            xmin = 72.307000
+            xmax = 73.049000
+            text = ""
+        intervals [48]:
+            xmin = 73.049000
+            xmax = 74.737000
+            text = "SPEAKER_00"
+        intervals [49]:
+            xmin = 74.737000
+            xmax = 75.057000
+            text = ""
+        intervals [50]:
+            xmin = 75.057000
+            xmax = 77.014000
+            text = "SPEAKER_00"
+        intervals [51]:
+            xmin = 77.014000
+            xmax = 77.605000
+            text = ""
+        intervals [52]:
+            xmin = 77.605000
+            xmax = 79.023000
+            text = "SPEAKER_00"
+        intervals [53]:
+            xmin = 79.023000
+            xmax = 79.175000
+            text = ""
+        intervals [54]:
+            xmin = 79.175000
+            xmax = 80.424000
+            text = "SPEAKER_00"
+        intervals [55]:
+            xmin = 80.424000
+            xmax = 80.491000
+            text = ""
+        intervals [56]:
+            xmin = 80.491000
+            xmax = 80.879000
+            text = "SPEAKER_00"
+        intervals [57]:
+            xmin = 80.879000
+            xmax = 81.622000
+            text = ""
+        intervals [58]:
+            xmin = 81.622000
+            xmax = 82.736000
+            text = "SPEAKER_00"
+        intervals [59]:
+            xmin = 82.736000
+            xmax = 83.140000
+            text = ""
+        intervals [60]:
+            xmin = 83.140000
+            xmax = 90.109000
+            text = "SPEAKER_00"
+        intervals [61]:
+            xmin = 90.109000
+            xmax = 90.380000
+            text = ""
+        intervals [62]:
+            xmin = 90.380000
+            xmax = 91.679000
+            text = "SPEAKER_00"
+        intervals [63]:
+            xmin = 91.679000
+            xmax = 91.797000
+            text = ""
+        intervals [64]:
+            xmin = 91.797000
+            xmax = 91.831000
+            text = "SPEAKER_00"
+        intervals [65]:
+            xmin = 91.831000
+            xmax = 91.848000
+            text = ""
+        intervals [66]:
+            xmin = 91.848000
+            xmax = 92.304000
+            text = "SPEAKER_00"
+        intervals [67]:
+            xmin = 92.304000
+            xmax = 93.215000
+            text = ""
+        intervals [68]:
+            xmin = 93.215000
+            xmax = 94.987000
+            text = "SPEAKER_00"
+        intervals [69]:
+            xmin = 94.987000
+            xmax = 95.560000
+            text = ""
+        intervals [70]:
+            xmin = 95.560000
+            xmax = 99.931000
+            text = "SPEAKER_00"
+        intervals [71]:
+            xmin = 99.931000
+            xmax = 100.235000
+            text = ""
+        intervals [72]:
+            xmin = 100.235000
+            xmax = 101.754000
+            text = "SPEAKER_00"
+        intervals [73]:
+            xmin = 101.754000
+            xmax = 102.665000
+            text = ""
+        intervals [74]:
+            xmin = 102.665000
+            xmax = 107.592000
+            text = "SPEAKER_00"
+        intervals [75]:
+            xmin = 107.592000
+            xmax = 108.166000
+            text = ""
+        intervals [76]:
+            xmin = 108.166000
+            xmax = 109.162000
+            text = "SPEAKER_00"
+        intervals [77]:
+            xmin = 109.162000
+            xmax = 109.415000
+            text = ""
+        intervals [78]:
+            xmin = 109.415000
+            xmax = 109.753000
+            text = "SPEAKER_00"
+        intervals [79]:
+            xmin = 109.753000
+            xmax = 110.630000
+            text = ""
+        intervals [80]:
+            xmin = 110.630000
+            xmax = 113.667000
+            text = "SPEAKER_00"
+        intervals [81]:
+            xmin = 113.667000
+            xmax = 114.477000
+            text = ""
+        intervals [82]:
+            xmin = 114.477000
+            xmax = 119.809000
+            text = "SPEAKER_00"
+        intervals [83]:
+            xmin = 119.809000
+            xmax = 120.704000
+            text = ""
+        intervals [84]:
+            xmin = 120.704000
+            xmax = 124.821000
+            text = "SPEAKER_00"
+        intervals [85]:
+            xmin = 124.821000
+            xmax = 126.222000
+            text = ""
+        intervals [86]:
+            xmin = 126.222000
+            xmax = 128.129000
+            text = "SPEAKER_00"
+        intervals [87]:
+            xmin = 128.129000
+            xmax = 128.804000
+            text = ""
+        intervals [88]:
+            xmin = 128.804000
+            xmax = 130.626000
+            text = "SPEAKER_00"
+        intervals [89]:
+            xmin = 130.626000
+            xmax = 131.791000
+            text = ""
+        intervals [90]:
+            xmin = 131.791000
+            xmax = 135.672000
+            text = "SPEAKER_00"
+        intervals [91]:
+            xmin = 135.672000
+            xmax = 136.617000
+            text = ""
+        intervals [92]:
+            xmin = 136.617000
+            xmax = 137.225000
+            text = "SPEAKER_00"
+        intervals [93]:
+            xmin = 137.225000
+            xmax = 137.360000
+            text = ""
+        intervals [94]:
+            xmin = 137.360000
+            xmax = 139.486000
+            text = "SPEAKER_00"
+        intervals [95]:
+            xmin = 139.486000
+            xmax = 140.347000
+            text = ""
+        intervals [96]:
+            xmin = 140.347000
+            xmax = 140.870000
+            text = "SPEAKER_00"
+        intervals [97]:
+            xmin = 140.870000
+            xmax = 141.089000
+            text = ""
+        intervals [98]:
+            xmin = 141.089000
+            xmax = 143.603000
+            text = "SPEAKER_00"
+        intervals [99]:
+            xmin = 143.603000
+            xmax = 144.143000
+            text = ""
+        intervals [100]:
+            xmin = 144.143000
+            xmax = 149.155000
+            text = "SPEAKER_00"
+        intervals [101]:
+            xmin = 149.155000
+            xmax = 149.594000
+            text = ""
+        intervals [102]:
+            xmin = 149.594000
+            xmax = 149.948000
+            text = "SPEAKER_00"
+        intervals [103]:
+            xmin = 149.948000
+            xmax = 150.691000
+            text = ""
+        intervals [104]:
+            xmin = 150.691000
+            xmax = 155.770000
+            text = "SPEAKER_00"
+        intervals [105]:
+            xmin = 155.770000
+            xmax = 156.665000
+            text = ""
+        intervals [106]:
+            xmin = 156.665000
+            xmax = 158.606000
+            text = "SPEAKER_00"
+        intervals [107]:
+            xmin = 158.606000
+            xmax = 159.432000
+            text = ""
+        intervals [108]:
+            xmin = 159.432000
+            xmax = 162.571000
+            text = "SPEAKER_00"
+        intervals [109]:
+            xmin = 162.571000
+            xmax = 163.398000
+            text = ""
+        intervals [110]:
+            xmin = 163.398000
+            xmax = 168.646000
+            text = "SPEAKER_00"
+        intervals [111]:
+            xmin = 168.646000
+            xmax = 169.574000
+            text = ""
+        intervals [112]:
+            xmin = 169.574000
+            xmax = 170.671000
+            text = "SPEAKER_00"
+        intervals [113]:
+            xmin = 170.671000
+            xmax = 170.789000
+            text = ""
+        intervals [114]:
+            xmin = 170.789000
+            xmax = 175.278000
+            text = "SPEAKER_00"
+        intervals [115]:
+            xmin = 175.278000
+            xmax = 176.054000
+            text = ""
+        intervals [116]:
+            xmin = 176.054000
+            xmax = 176.560000
+            text = "SPEAKER_00"
+        intervals [117]:
+            xmin = 176.560000
+            xmax = 176.881000
+            text = ""
+        intervals [118]:
+            xmin = 176.881000
+            xmax = 177.421000
+            text = "SPEAKER_00"
+        intervals [119]:
+            xmin = 177.421000
+            xmax = 177.455000
+            text = ""
+        intervals [120]:
+            xmin = 177.455000
+            xmax = 178.282000
+            text = "SPEAKER_00"
+        intervals [121]:
+            xmin = 178.282000
+            xmax = 179.159000
+            text = ""
+        intervals [122]:
+            xmin = 179.159000
+            xmax = 182.332000
+            text = "SPEAKER_00"
+        intervals [123]:
+            xmin = 182.332000
+            xmax = 182.500000
+            text = ""
+        intervals [124]:
+            xmin = 182.500000
+            xmax = 185.537000
+            text = "SPEAKER_00"
+        intervals [125]:
+            xmin = 185.537000
+            xmax = 186.787000
+            text = ""
+        intervals [126]:
+            xmin = 186.787000
+            xmax = 188.306000
+            text = "SPEAKER_00"
+        intervals [127]:
+            xmin = 188.306000
+            xmax = 188.710000
+            text = ""
+        intervals [128]:
+            xmin = 188.710000
+            xmax = 189.081000
+            text = "SPEAKER_00"
+        intervals [129]:
+            xmin = 189.081000
+            xmax = 190.195000
+            text = ""
+        intervals [130]:
+            xmin = 190.195000
+            xmax = 192.507000
+            text = "SPEAKER_00"
+        intervals [131]:
+            xmin = 192.507000
+            xmax = 193.300000
+            text = ""
+        intervals [132]:
+            xmin = 193.300000
+            xmax = 194.582000
+            text = "SPEAKER_00"
+        intervals [133]:
+            xmin = 194.582000
+            xmax = 195.595000
+            text = ""
+        intervals [134]:
+            xmin = 195.595000
+            xmax = 198.936000
+            text = "SPEAKER_00"
+        intervals [135]:
+            xmin = 198.936000
+            xmax = 199.477000
+            text = ""
+        intervals [136]:
+            xmin = 199.477000
+            xmax = 200.253000
+            text = "SPEAKER_00"
+        intervals [137]:
+            xmin = 200.253000
+            xmax = 200.472000
+            text = ""
+        intervals [138]:
+            xmin = 200.472000
+            xmax = 209.095000
+            text = "SPEAKER_00"
+        intervals [139]:
+            xmin = 209.095000
+            xmax = 210.007000
+            text = ""
+        intervals [140]:
+            xmin = 210.007000
+            xmax = 214.158000
+            text = "SPEAKER_00"
+        intervals [141]:
+            xmin = 214.158000
+            xmax = 214.597000
+            text = ""
+        intervals [142]:
+            xmin = 214.597000
+            xmax = 215.896000
+            text = "SPEAKER_00"
+        intervals [143]:
+            xmin = 215.896000
+            xmax = 216.824000
+            text = ""
+        intervals [144]:
+            xmin = 216.824000
+            xmax = 218.849000
+            text = "SPEAKER_00"
+        intervals [145]:
+            xmin = 218.849000
+            xmax = 219.895000
+            text = ""
+        intervals [146]:
+            xmin = 219.895000
+            xmax = 220.351000
+            text = "SPEAKER_00"
+        intervals [147]:
+            xmin = 220.351000
+            xmax = 220.435000
+            text = ""
+        intervals [148]:
+            xmin = 220.435000
+            xmax = 223.017000
+            text = "SPEAKER_00"
+        intervals [149]:
+            xmin = 223.017000
+            xmax = 224.857000
+            text = ""
+        intervals [150]:
+            xmin = 224.857000
+            xmax = 225.667000
+            text = "SPEAKER_00"
+        intervals [151]:
+            xmin = 225.667000
+            xmax = 226.207000
+            text = ""
+        intervals [152]:
+            xmin = 226.207000
+            xmax = 226.561000
+            text = "SPEAKER_00"
+        intervals [153]:
+            xmin = 226.561000
+            xmax = 226.966000
+            text = ""
+        intervals [154]:
+            xmin = 226.966000
+            xmax = 227.894000
+            text = "SPEAKER_00"
+        intervals [155]:
+            xmin = 227.894000
+            xmax = 228.957000
+            text = ""
+        intervals [156]:
+            xmin = 228.957000
+            xmax = 230.712000
+            text = "SPEAKER_00"
+        intervals [157]:
+            xmin = 230.712000
+            xmax = 231.590000
+            text = ""
+        intervals [158]:
+            xmin = 231.590000
+            xmax = 234.493000
+            text = "SPEAKER_00"
+        intervals [159]:
+            xmin = 234.493000
+            xmax = 235.437000
+            text = ""
+        intervals [160]:
+            xmin = 235.437000
+            xmax = 235.893000
+            text = "SPEAKER_00"
+        intervals [161]:
+            xmin = 235.893000
+            xmax = 236.078000
+            text = ""
+        intervals [162]:
+            xmin = 236.078000
+            xmax = 236.466000
+            text = "SPEAKER_00"
+        intervals [163]:
+            xmin = 236.466000
+            xmax = 237.378000
+            text = ""
+        intervals [164]:
+            xmin = 237.378000
+            xmax = 237.918000
+            text = "SPEAKER_00"
+        intervals [165]:
+            xmin = 237.918000
+            xmax = 238.103000
+            text = ""
+        intervals [166]:
+            xmin = 238.103000
+            xmax = 239.706000
+            text = "SPEAKER_00"
+        intervals [167]:
+            xmin = 239.706000
+            xmax = 241.445000
+            text = ""
+        intervals [168]:
+            xmin = 241.445000
+            xmax = 242.474000
+            text = "SPEAKER_00"
+        intervals [169]:
+            xmin = 242.474000
+            xmax = 242.795000
+            text = ""
+        intervals [170]:
+            xmin = 242.795000
+            xmax = 247.368000
+            text = "SPEAKER_00"
+        intervals [171]:
+            xmin = 247.368000
+            xmax = 249.494000
+            text = ""
+        intervals [172]:
+            xmin = 249.494000
+            xmax = 251.080000
+            text = "SPEAKER_00"
+        intervals [173]:
+            xmin = 251.080000
+            xmax = 252.700000
+            text = ""
+        intervals [174]:
+            xmin = 252.700000
+            xmax = 253.189000
+            text = "SPEAKER_00"
+        intervals [175]:
+            xmin = 253.189000
+            xmax = 254.236000
+            text = ""
+        intervals [176]:
+            xmin = 254.236000
+            xmax = 255.974000
+            text = "SPEAKER_00"
+        intervals [177]:
+            xmin = 255.974000
+            xmax = 256.953000
+            text = ""
+        intervals [178]:
+            xmin = 256.953000
+            xmax = 258.911000
+            text = "SPEAKER_00"
+        intervals [179]:
+            xmin = 258.911000
+            xmax = 259.332000
+            text = ""
+        intervals [180]:
+            xmin = 259.332000
+            xmax = 260.699000
+            text = "SPEAKER_00"
+        intervals [181]:
+            xmin = 260.699000
+            xmax = 260.902000
+            text = ""
+        intervals [182]:
+            xmin = 260.902000
+            xmax = 263.450000
+            text = "SPEAKER_00"
+        intervals [183]:
+            xmin = 263.450000
+            xmax = 264.378000
+            text = ""
+        intervals [184]:
+            xmin = 264.378000
+            xmax = 264.800000
+            text = "SPEAKER_00"
+        intervals [185]:
+            xmin = 264.800000
+            xmax = 265.627000
+            text = ""
+        intervals [186]:
+            xmin = 265.627000
+            xmax = 266.926000
+            text = "SPEAKER_00"
+        intervals [187]:
+            xmin = 266.926000
+            xmax = 267.685000
+            text = ""
+        intervals [188]:
+            xmin = 267.685000
+            xmax = 268.562000
+            text = "SPEAKER_00"
+        intervals [189]:
+            xmin = 268.562000
+            xmax = 269.440000
+            text = ""
+        intervals [190]:
+            xmin = 269.440000
+            xmax = 269.929000
+            text = "SPEAKER_00"
+        intervals [191]:
+            xmin = 269.929000
+            xmax = 270.672000
+            text = ""
+        intervals [192]:
+            xmin = 270.672000
+            xmax = 272.360000
+            text = "SPEAKER_00"
+        intervals [193]:
+            xmin = 272.360000
+            xmax = 273.018000
+            text = ""
+        intervals [194]:
+            xmin = 273.018000
+            xmax = 273.963000
+            text = "SPEAKER_00"
+        intervals [195]:
+            xmin = 273.963000
+            xmax = 274.688000
+            text = ""
+        intervals [196]:
+            xmin = 274.688000
+            xmax = 275.042000
+            text = "SPEAKER_00"
+        intervals [197]:
+            xmin = 275.042000
+            xmax = 275.735000
+            text = ""
+        intervals [198]:
+            xmin = 275.735000
+            xmax = 278.924000
+            text = "SPEAKER_00"
+        intervals [199]:
+            xmin = 278.924000
+            xmax = 279.565000
+            text = ""
+        intervals [200]:
+            xmin = 279.565000
+            xmax = 280.189000
+            text = "SPEAKER_00"
+        intervals [201]:
+            xmin = 280.189000
+            xmax = 280.443000
+            text = ""
+        intervals [202]:
+            xmin = 280.443000
+            xmax = 281.304000
+            text = "SPEAKER_00"
+        intervals [203]:
+            xmin = 281.304000
+            xmax = 283.092000
+            text = ""
+        intervals [204]:
+            xmin = 283.092000
+            xmax = 284.763000
+            text = "SPEAKER_00"
+        intervals [205]:
+            xmin = 284.763000
+            xmax = 285.185000
+            text = ""
+        intervals [206]:
+            xmin = 285.185000
+            xmax = 287.396000
+            text = "SPEAKER_00"
+        intervals [207]:
+            xmin = 287.396000
+            xmax = 288.222000
+            text = ""
+        intervals [208]:
+            xmin = 288.222000
+            xmax = 288.576000
+            text = "SPEAKER_00"
+        intervals [209]:
+            xmin = 288.576000
+            xmax = 289.083000
+            text = ""
+        intervals [210]:
+            xmin = 289.083000
+            xmax = 291.024000
+            text = "SPEAKER_00"
+        intervals [211]:
+            xmin = 291.024000
+            xmax = 291.091000
+            text = ""
+        intervals [212]:
+            xmin = 291.091000
+            xmax = 291.395000
+            text = "SPEAKER_00"
+        intervals [213]:
+            xmin = 291.395000
+            xmax = 291.665000
+            text = ""
+        intervals [214]:
+            xmin = 291.665000
+            xmax = 292.340000
+            text = "SPEAKER_00"
+        intervals [215]:
+            xmin = 292.340000
+            xmax = 292.930000
+            text = ""
+        intervals [216]:
+            xmin = 292.930000
+            xmax = 294.213000
+            text = "SPEAKER_00"
+        intervals [217]:
+            xmin = 294.213000
+            xmax = 294.922000
+            text = ""
+        intervals [218]:
+            xmin = 294.922000
+            xmax = 295.513000
+            text = "SPEAKER_00"
+        intervals [219]:
+            xmin = 295.513000
+            xmax = 295.968000
+            text = ""
+        intervals [220]:
+            xmin = 295.968000
+            xmax = 297.250000
+            text = "SPEAKER_00"
+        intervals [221]:
+            xmin = 297.250000
+            xmax = 297.301000
+            text = ""
+        intervals [222]:
+            xmin = 297.301000
+            xmax = 299.326000
+            text = "SPEAKER_00"
+        intervals [223]:
+            xmin = 299.326000
+            xmax = 300.203000
+            text = ""
+        intervals [224]:
+            xmin = 300.203000
+            xmax = 300.777000
+            text = "SPEAKER_00"
+        intervals [225]:
+            xmin = 300.777000
+            xmax = 301.334000
+            text = ""
+        intervals [226]:
+            xmin = 301.334000
+            xmax = 303.595000
+            text = "SPEAKER_00"
+        intervals [227]:
+            xmin = 303.595000
+            xmax = 304.473000
+            text = ""
+        intervals [228]:
+            xmin = 304.473000
+            xmax = 306.954000
+            text = "SPEAKER_00"
+        intervals [229]:
+            xmin = 306.954000
+            xmax = 307.426000
+            text = ""
+        intervals [230]:
+            xmin = 307.426000
+            xmax = 312.893000
+            text = "SPEAKER_00"
+        intervals [231]:
+            xmin = 312.893000
+            xmax = 313.332000
+            text = ""
+        intervals [232]:
+            xmin = 313.332000
+            xmax = 317.905000
+            text = "SPEAKER_00"
+        intervals [233]:
+            xmin = 317.905000
+            xmax = 318.277000
+            text = ""
+        intervals [234]:
+            xmin = 318.277000
+            xmax = 321.416000
+            text = "SPEAKER_00"
+        intervals [235]:
+            xmin = 321.416000
+            xmax = 321.972000
+            text = ""
+        intervals [236]:
+            xmin = 321.972000
+            xmax = 323.103000
+            text = "SPEAKER_00"
+        intervals [237]:
+            xmin = 323.103000
+            xmax = 324.014000
+            text = ""
+        intervals [238]:
+            xmin = 324.014000
+            xmax = 325.280000
+            text = "SPEAKER_00"
+        intervals [239]:
+            xmin = 325.280000
+            xmax = 325.583000
+            text = ""
+        intervals [240]:
+            xmin = 325.583000
+            xmax = 332.552000
+            text = "SPEAKER_00"
+        intervals [241]:
+            xmin = 332.552000
+            xmax = 332.958000
+            text = ""
+        intervals [242]:
+            xmin = 332.958000
+            xmax = 334.342000
+            text = "SPEAKER_00"
+        intervals [243]:
+            xmin = 334.342000
+            xmax = 334.578000
+            text = ""
+        intervals [244]:
+            xmin = 334.578000
+            xmax = 335.894000
+            text = "SPEAKER_00"
+        intervals [245]:
+            xmin = 335.894000
+            xmax = 336.147000
+            text = ""
+        intervals [246]:
+            xmin = 336.147000
+            xmax = 336.957000
+            text = "SPEAKER_00"
+        intervals [247]:
+            xmin = 336.957000
+            xmax = 337.143000
+            text = ""
+        intervals [248]:
+            xmin = 337.143000
+            xmax = 341.412000
+            text = "SPEAKER_00"
+        intervals [249]:
+            xmin = 341.412000
+            xmax = 342.374000
+            text = ""
+        intervals [250]:
+            xmin = 342.374000
+            xmax = 342.998000
+            text = "SPEAKER_00"
+        intervals [251]:
+            xmin = 342.998000
+            xmax = 343.420000
+            text = ""
+        intervals [252]:
+            xmin = 343.420000
+            xmax = 344.973000
+            text = "SPEAKER_00"
+        intervals [253]:
+            xmin = 344.973000
+            xmax = 345.513000
+            text = ""
+        intervals [254]:
+            xmin = 345.513000
+            xmax = 345.935000
+            text = "SPEAKER_00"
+        intervals [255]:
+            xmin = 345.935000
+            xmax = 347.133000
+            text = ""
+        intervals [256]:
+            xmin = 347.133000
+            xmax = 349.951000
+            text = "SPEAKER_00"
+        intervals [257]:
+            xmin = 349.951000
+            xmax = 350.727000
+            text = ""
+        intervals [258]:
+            xmin = 350.727000
+            xmax = 351.402000
+            text = "SPEAKER_00"
+        intervals [259]:
+            xmin = 351.402000
+            xmax = 352.246000
+            text = ""
+        intervals [260]:
+            xmin = 352.246000
+            xmax = 352.702000
+            text = "SPEAKER_00"
+        intervals [261]:
+            xmin = 352.702000
+            xmax = 353.140000
+            text = ""
+        intervals [262]:
+            xmin = 353.140000
+            xmax = 353.596000
+            text = "SPEAKER_00"
+        intervals [263]:
+            xmin = 353.596000
+            xmax = 354.102000
+            text = ""
+        intervals [264]:
+            xmin = 354.102000
+            xmax = 358.000000
+            text = "SPEAKER_00"
+        intervals [265]:
+            xmin = 358.000000
+            xmax = 358.523000
+            text = ""
+        intervals [266]:
+            xmin = 358.523000
+            xmax = 363.619000
+            text = "SPEAKER_00"
+        intervals [267]:
+            xmin = 363.619000
+            xmax = 364.193000
+            text = ""
+        intervals [268]:
+            xmin = 364.193000
+            xmax = 366.032000
+            text = "SPEAKER_00"
+        intervals [269]:
+            xmin = 366.032000
+            xmax = 366.083000
+            text = ""
+        intervals [270]:
+            xmin = 366.083000
+            xmax = 366.657000
+            text = "SPEAKER_00"
+        intervals [271]:
+            xmin = 366.657000
+            xmax = 367.147000
+            text = ""
+        intervals [272]:
+            xmin = 367.147000
+            xmax = 368.531000
+            text = "SPEAKER_00"
+        intervals [273]:
+            xmin = 368.531000
+            xmax = 369.290000
+            text = ""
+        intervals [274]:
+            xmin = 369.290000
+            xmax = 370.353000
+            text = "SPEAKER_00"
+        intervals [275]:
+            xmin = 370.353000
+            xmax = 370.690000
+            text = ""
+        intervals [276]:
+            xmin = 370.690000
+            xmax = 371.095000
+            text = "SPEAKER_00"
+        intervals [277]:
+            xmin = 371.095000
+            xmax = 371.281000
+            text = ""
+        intervals [278]:
+            xmin = 371.281000
+            xmax = 373.728000
+            text = "SPEAKER_00"
+        intervals [279]:
+            xmin = 373.728000
+            xmax = 374.167000
+            text = ""
+        intervals [280]:
+            xmin = 374.167000
+            xmax = 375.213000
+            text = "SPEAKER_00"
+        intervals [281]:
+            xmin = 375.213000
+            xmax = 376.225000
+            text = ""
+        intervals [282]:
+            xmin = 376.225000
+            xmax = 377.356000
+            text = "SPEAKER_00"
+        intervals [283]:
+            xmin = 377.356000
+            xmax = 377.795000
+            text = ""
+        intervals [284]:
+            xmin = 377.795000
+            xmax = 380.225000
+            text = "SPEAKER_00"
+        intervals [285]:
+            xmin = 380.225000
+            xmax = 380.765000
+            text = ""
+        intervals [286]:
+            xmin = 380.765000
+            xmax = 381.356000
+            text = "SPEAKER_00"
+        intervals [287]:
+            xmin = 381.356000
+            xmax = 381.710000
+            text = ""
+        intervals [288]:
+            xmin = 381.710000
+            xmax = 385.794000
+            text = "SPEAKER_00"
+        intervals [289]:
+            xmin = 385.794000
+            xmax = 386.418000
+            text = ""
+        intervals [290]:
+            xmin = 386.418000
+            xmax = 386.992000
+            text = "SPEAKER_00"
+        intervals [291]:
+            xmin = 386.992000
+            xmax = 388.173000
+            text = ""
+        intervals [292]:
+            xmin = 388.173000
+            xmax = 390.097000
+            text = "SPEAKER_00"
+        intervals [293]:
+            xmin = 390.097000
+            xmax = 390.282000
+            text = ""
+        intervals [294]:
+            xmin = 390.282000
+            xmax = 390.721000
+            text = "SPEAKER_00"
+        intervals [295]:
+            xmin = 390.721000
+            xmax = 390.890000
+            text = ""
+        intervals [296]:
+            xmin = 390.890000
+            xmax = 392.105000
+            text = "SPEAKER_00"
+        intervals [297]:
+            xmin = 392.105000
+            xmax = 392.982000
+            text = ""
+        intervals [298]:
+            xmin = 392.982000
+            xmax = 393.370000
+            text = "SPEAKER_00"
+        intervals [299]:
+            xmin = 393.370000
+            xmax = 393.691000
+            text = ""
+        intervals [300]:
+            xmin = 393.691000
+            xmax = 395.379000
+            text = "SPEAKER_00"
+        intervals [301]:
+            xmin = 395.379000
+            xmax = 395.699000
+            text = ""
+        intervals [302]:
+            xmin = 395.699000
+            xmax = 396.036000
+            text = "SPEAKER_00"
+        intervals [303]:
+            xmin = 396.036000
+            xmax = 396.796000
+            text = ""
+        intervals [304]:
+            xmin = 396.796000
+            xmax = 398.129000
+            text = "SPEAKER_00"
+        intervals [305]:
+            xmin = 398.129000
+            xmax = 399.175000
+            text = ""
+        intervals [306]:
+            xmin = 399.175000
+            xmax = 399.664000
+            text = "SPEAKER_00"
+        intervals [307]:
+            xmin = 399.664000
+            xmax = 400.998000
+            text = ""
+        intervals [308]:
+            xmin = 400.998000
+            xmax = 403.091000
+            text = "SPEAKER_00"
+        intervals [309]:
+            xmin = 403.091000
+            xmax = 403.343000
+            text = ""
+        intervals [310]:
+            xmin = 403.343000
+            xmax = 403.664000
+            text = "SPEAKER_00"
+        intervals [311]:
+            xmin = 403.664000
+            xmax = 403.900000
+            text = ""
+        intervals [312]:
+            xmin = 403.900000
+            xmax = 405.115000
+            text = "SPEAKER_00"
+        intervals [313]:
+            xmin = 405.115000
+            xmax = 406.263000
+            text = ""
+        intervals [314]:
+            xmin = 406.263000
+            xmax = 407.461000
+            text = "SPEAKER_00"
+        intervals [315]:
+            xmin = 407.461000
+            xmax = 407.900000
+            text = ""
+        intervals [316]:
+            xmin = 407.900000
+            xmax = 408.457000
+            text = "SPEAKER_00"
+        intervals [317]:
+            xmin = 408.457000
+            xmax = 408.693000
+            text = ""
+        intervals [318]:
+            xmin = 408.693000
+            xmax = 413.469000
+            text = "SPEAKER_00"
+        intervals [319]:
+            xmin = 413.469000
+            xmax = 413.806000
+            text = ""
+        intervals [320]:
+            xmin = 413.806000
+            xmax = 414.363000
+            text = "SPEAKER_00"
+        intervals [321]:
+            xmin = 414.363000
+            xmax = 414.970000
+            text = ""
+        intervals [322]:
+            xmin = 414.970000
+            xmax = 417.484000
+            text = "SPEAKER_00"
+        intervals [323]:
+            xmin = 417.484000
+            xmax = 418.430000
+            text = ""
+        intervals [324]:
+            xmin = 418.430000
+            xmax = 422.024000
+            text = "SPEAKER_00"
+        intervals [325]:
+            xmin = 422.024000
+            xmax = 422.851000
+            text = ""
+        intervals [326]:
+            xmin = 422.851000
+            xmax = 424.910000
+            text = "SPEAKER_00"
+        intervals [327]:
+            xmin = 424.910000
+            xmax = 426.007000
+            text = ""
+        intervals [328]:
+            xmin = 426.007000
+            xmax = 426.361000
+            text = "SPEAKER_00"
+        intervals [329]:
+            xmin = 426.361000
+            xmax = 426.952000
+            text = ""
+        intervals [330]:
+            xmin = 426.952000
+            xmax = 428.420000
+            text = "SPEAKER_00"
+        intervals [331]:
+            xmin = 428.420000
+            xmax = 429.230000
+            text = ""
+        intervals [332]:
+            xmin = 429.230000
+            xmax = 430.226000
+            text = "SPEAKER_00"
+        intervals [333]:
+            xmin = 430.226000
+            xmax = 430.597000
+            text = ""
+        intervals [334]:
+            xmin = 430.597000
+            xmax = 431.036000
+            text = "SPEAKER_00"
+        intervals [335]:
+            xmin = 431.036000
+            xmax = 431.744000
+            text = ""
+        intervals [336]:
+            xmin = 431.744000
+            xmax = 432.571000
+            text = "SPEAKER_00"
+        intervals [337]:
+            xmin = 432.571000
+            xmax = 432.892000
+            text = ""
+        intervals [338]:
+            xmin = 432.892000
+            xmax = 433.229000
+            text = "SPEAKER_00"
+        intervals [339]:
+            xmin = 433.229000
+            xmax = 434.140000
+            text = ""
+        intervals [340]:
+            xmin = 434.140000
+            xmax = 437.346000
+            text = "SPEAKER_00"
+        intervals [341]:
+            xmin = 437.346000
+            xmax = 437.971000
+            text = ""
+        intervals [342]:
+            xmin = 437.971000
+            xmax = 440.215000
+            text = "SPEAKER_00"
+        intervals [343]:
+            xmin = 440.215000
+            xmax = 441.093000
+            text = ""
+        intervals [344]:
+            xmin = 441.093000
+            xmax = 441.819000
+            text = "SPEAKER_00"
+        intervals [345]:
+            xmin = 441.819000
+            xmax = 442.628000
+            text = ""
+        intervals [346]:
+            xmin = 442.628000
+            xmax = 445.126000
+            text = "SPEAKER_00"
+        intervals [347]:
+            xmin = 445.126000
+            xmax = 445.396000
+            text = ""
+        intervals [348]:
+            xmin = 445.396000
+            xmax = 446.172000
+            text = "SPEAKER_00"
+        intervals [349]:
+            xmin = 446.172000
+            xmax = 446.476000
+            text = ""
+        intervals [350]:
+            xmin = 446.476000
+            xmax = 448.872000
+            text = "SPEAKER_00"
+        intervals [351]:
+            xmin = 448.872000
+            xmax = 449.665000
+            text = ""
+        intervals [352]:
+            xmin = 449.665000
+            xmax = 450.526000
+            text = "SPEAKER_00"
+        intervals [353]:
+            xmin = 450.526000
+            xmax = 451.285000
+            text = ""
+        intervals [354]:
+            xmin = 451.285000
+            xmax = 451.454000
+            text = "SPEAKER_00"
+        intervals [355]:
+            xmin = 451.454000
+            xmax = 453.209000
+            text = ""
+        intervals [356]:
+            xmin = 453.209000
+            xmax = 453.732000
+            text = "SPEAKER_00"
+        intervals [357]:
+            xmin = 453.732000
+            xmax = 454.120000
+            text = ""
+        intervals [358]:
+            xmin = 454.120000
+            xmax = 456.027000
+            text = "SPEAKER_00"
+        intervals [359]:
+            xmin = 456.027000
+            xmax = 456.719000
+            text = ""
+        intervals [360]:
+            xmin = 456.719000
+            xmax = 458.491000
+            text = "SPEAKER_00"
+        intervals [361]:
+            xmin = 458.491000
+            xmax = 459.368000
+            text = ""
+        intervals [362]:
+            xmin = 459.368000
+            xmax = 459.756000
+            text = "SPEAKER_00"
+        intervals [363]:
+            xmin = 459.756000
+            xmax = 460.668000
+            text = ""
+        intervals [364]:
+            xmin = 460.668000
+            xmax = 462.237000
+            text = "SPEAKER_00"
+        intervals [365]:
+            xmin = 462.237000
+            xmax = 462.592000
+            text = ""
+        intervals [366]:
+            xmin = 462.592000
+            xmax = 464.583000
+            text = "SPEAKER_00"
+        intervals [367]:
+            xmin = 464.583000
+            xmax = 465.190000
+            text = ""
+        intervals [368]:
+            xmin = 465.190000
+            xmax = 465.798000
+            text = "SPEAKER_00"
+        intervals [369]:
+            xmin = 465.798000
+            xmax = 466.338000
+            text = ""
+        intervals [370]:
+            xmin = 466.338000
+            xmax = 466.827000
+            text = "SPEAKER_00"
+        intervals [371]:
+            xmin = 466.827000
+            xmax = 467.131000
+            text = ""
+        intervals [372]:
+            xmin = 467.131000
+            xmax = 468.380000
+            text = "SPEAKER_00"
+        intervals [373]:
+            xmin = 468.380000
+            xmax = 469.072000
+            text = ""
+        intervals [374]:
+            xmin = 469.072000
+            xmax = 469.612000
+            text = "SPEAKER_00"
+        intervals [375]:
+            xmin = 469.612000
+            xmax = 471.603000
+            text = ""
+        intervals [376]:
+            xmin = 471.603000
+            xmax = 472.885000
+            text = "SPEAKER_00"
+        intervals [377]:
+            xmin = 472.885000
+            xmax = 473.493000
+            text = ""
+        intervals [378]:
+            xmin = 473.493000
+            xmax = 473.831000
+            text = "SPEAKER_00"
+        intervals [379]:
+            xmin = 473.831000
+            xmax = 474.472000
+            text = ""
+        intervals [380]:
+            xmin = 474.472000
+            xmax = 475.771000
+            text = "SPEAKER_00"
+        intervals [381]:
+            xmin = 475.771000
+            xmax = 476.311000
+            text = ""
+        intervals [382]:
+            xmin = 476.311000
+            xmax = 477.020000
+            text = "SPEAKER_00"
+        intervals [383]:
+            xmin = 477.020000
+            xmax = 477.813000
+            text = ""
+        intervals [384]:
+            xmin = 477.813000
+            xmax = 481.137000
+            text = "SPEAKER_00"
+        intervals [385]:
+            xmin = 481.137000
+            xmax = 482.065000
+            text = ""
+        intervals [386]:
+            xmin = 482.065000
+            xmax = 484.849000
+            text = "SPEAKER_00"
+        intervals [387]:
+            xmin = 484.849000
+            xmax = 485.390000
+            text = ""
+        intervals [388]:
+            xmin = 485.390000
+            xmax = 486.031000
+            text = "SPEAKER_00"
+        intervals [389]:
+            xmin = 486.031000
+            xmax = 486.689000
+            text = ""
+        intervals [390]:
+            xmin = 486.689000
+            xmax = 488.073000
+            text = "SPEAKER_00"
+        intervals [391]:
+            xmin = 488.073000
+            xmax = 488.343000
+            text = ""
+        intervals [392]:
+            xmin = 488.343000
+            xmax = 489.406000
+            text = "SPEAKER_00"
+        intervals [393]:
+            xmin = 489.406000
+            xmax = 489.980000
+            text = ""
+        intervals [394]:
+            xmin = 489.980000
+            xmax = 495.869000
+            text = "SPEAKER_00"
+        intervals [395]:
+            xmin = 495.869000
+            xmax = 496.865000
+            text = ""
+        intervals [396]:
+            xmin = 496.865000
+            xmax = 497.540000
+            text = "SPEAKER_00"
+        intervals [397]:
+            xmin = 497.540000
+            xmax = 498.451000
+            text = ""
+        intervals [398]:
+            xmin = 498.451000
+            xmax = 499.025000
+            text = "SPEAKER_00"
+        intervals [399]:
+            xmin = 499.025000
+            xmax = 499.328000
+            text = ""
+        intervals [400]:
+            xmin = 499.328000
+            xmax = 501.319000
+            text = "SPEAKER_00"
+        intervals [401]:
+            xmin = 501.319000
+            xmax = 501.691000
+            text = ""
+        intervals [402]:
+            xmin = 501.691000
+            xmax = 504.948000
+            text = "SPEAKER_00"
+        intervals [403]:
+            xmin = 504.948000
+            xmax = 505.910000
+            text = ""
+        intervals [404]:
+            xmin = 505.910000
+            xmax = 506.349000
+            text = "SPEAKER_00"
+        intervals [405]:
+            xmin = 506.349000
+            xmax = 507.395000
+            text = ""
+        intervals [406]:
+            xmin = 507.395000
+            xmax = 508.407000
+            text = "SPEAKER_00"
+        intervals [407]:
+            xmin = 508.407000
+            xmax = 509.099000
+            text = ""
+        intervals [408]:
+            xmin = 509.099000
+            xmax = 509.875000
+            text = "SPEAKER_00"
+        intervals [409]:
+            xmin = 509.875000
+            xmax = 510.668000
+            text = ""
+        intervals [410]:
+            xmin = 510.668000
+            xmax = 512.406000
+            text = "SPEAKER_00"
+        intervals [411]:
+            xmin = 512.406000
+            xmax = 513.233000
+            text = ""
+        intervals [412]:
+            xmin = 513.233000
+            xmax = 515.241000
+            text = "SPEAKER_00"
+        intervals [413]:
+            xmin = 515.241000
+            xmax = 515.748000
+            text = ""
+        intervals [414]:
+            xmin = 515.748000
+            xmax = 519.022000
+            text = "SPEAKER_00"
+        intervals [415]:
+            xmin = 519.022000
+            xmax = 519.275000
+            text = ""
+        intervals [416]:
+            xmin = 519.275000
+            xmax = 521.013000
+            text = "SPEAKER_00"
+        intervals [417]:
+            xmin = 521.013000
+            xmax = 521.198000
+            text = ""
+        intervals [418]:
+            xmin = 521.198000
+            xmax = 521.350000
+            text = "SPEAKER_00"
+        intervals [419]:
+            xmin = 521.350000
+            xmax = 522.278000
+            text = ""
+        intervals [420]:
+            xmin = 522.278000
+            xmax = 522.886000
+            text = "SPEAKER_00"
+        intervals [421]:
+            xmin = 522.886000
+            xmax = 523.409000
+            text = ""
+        intervals [422]:
+            xmin = 523.409000
+            xmax = 524.287000
+            text = "SPEAKER_00"
+        intervals [423]:
+            xmin = 524.287000
+            xmax = 524.978000
+            text = ""
+        intervals [424]:
+            xmin = 524.978000
+            xmax = 525.147000
+            text = "SPEAKER_00"
+        intervals [425]:
+            xmin = 525.147000
+            xmax = 526.480000
+            text = ""
+        intervals [426]:
+            xmin = 526.480000
+            xmax = 527.712000
+            text = "SPEAKER_00"
+        intervals [427]:
+            xmin = 527.712000
+            xmax = 528.623000
+            text = ""
+        intervals [428]:
+            xmin = 528.623000
+            xmax = 528.994000
+            text = "SPEAKER_00"
+        intervals [429]:
+            xmin = 528.994000
+            xmax = 529.535000
+            text = ""
+        intervals [430]:
+            xmin = 529.535000
+            xmax = 530.024000
+            text = "SPEAKER_00"
+        intervals [431]:
+            xmin = 530.024000
+            xmax = 531.492000
+            text = ""
+        intervals [432]:
+            xmin = 531.492000
+            xmax = 532.083000
+            text = "SPEAKER_00"
+        intervals [433]:
+            xmin = 532.083000
+            xmax = 532.960000
+            text = ""
+        intervals [434]:
+            xmin = 532.960000
+            xmax = 533.247000
+            text = "SPEAKER_00"
+        intervals [435]:
+            xmin = 533.247000
+            xmax = 534.293000
+            text = ""
+        intervals [436]:
+            xmin = 534.293000
+            xmax = 534.715000
+            text = "SPEAKER_00"
+        intervals [437]:
+            xmin = 534.715000
+            xmax = 535.492000
+            text = ""
+        intervals [438]:
+            xmin = 535.492000
+            xmax = 535.948000
+            text = "SPEAKER_00"
+        intervals [439]:
+            xmin = 535.948000
+            xmax = 536.251000
+            text = ""
+        intervals [440]:
+            xmin = 536.251000
+            xmax = 538.428000
+            text = "SPEAKER_00"
+        intervals [441]:
+            xmin = 538.428000
+            xmax = 539.069000
+            text = ""
+        intervals [442]:
+            xmin = 539.069000
+            xmax = 539.643000
+            text = "SPEAKER_00"
+        intervals [443]:
+            xmin = 539.643000
+            xmax = 540.098000
+            text = ""
+        intervals [444]:
+            xmin = 540.098000
+            xmax = 541.786000
+            text = "SPEAKER_00"
+        intervals [445]:
+            xmin = 541.786000
+            xmax = 542.343000
+            text = ""
+        intervals [446]:
+            xmin = 542.343000
+            xmax = 542.832000
+            text = "SPEAKER_00"
+        intervals [447]:
+            xmin = 542.832000
+            xmax = 543.473000
+            text = ""
+        intervals [448]:
+            xmin = 543.473000
+            xmax = 543.794000
+            text = "SPEAKER_00"
+        intervals [449]:
+            xmin = 543.794000
+            xmax = 544.402000
+            text = ""
+        intervals [450]:
+            xmin = 544.402000
+            xmax = 546.748000
+            text = "SPEAKER_00"
+        intervals [451]:
+            xmin = 546.748000
+            xmax = 547.220000
+            text = ""
+        intervals [452]:
+            xmin = 547.220000
+            xmax = 547.659000
+            text = "SPEAKER_00"
+        intervals [453]:
+            xmin = 547.659000
+            xmax = 548.215000
+            text = ""
+        intervals [454]:
+            xmin = 548.215000
+            xmax = 549.801000
+            text = "SPEAKER_00"
+        intervals [455]:
+            xmin = 549.801000
+            xmax = 550.105000
+            text = ""
+        intervals [456]:
+            xmin = 550.105000
+            xmax = 556.838000
+            text = "SPEAKER_00"
+        intervals [457]:
+            xmin = 556.838000
+            xmax = 557.615000
+            text = ""
+        intervals [458]:
+            xmin = 557.615000
+            xmax = 558.172000
+            text = "SPEAKER_00"
+        intervals [459]:
+            xmin = 558.172000
+            xmax = 558.880000
+            text = ""
+        intervals [460]:
+            xmin = 558.880000
+            xmax = 562.052000
+            text = "SPEAKER_00"
+        intervals [461]:
+            xmin = 562.052000
+            xmax = 562.913000
+            text = ""
+        intervals [462]:
+            xmin = 562.913000
+            xmax = 564.955000
+            text = "SPEAKER_00"
+        intervals [463]:
+            xmin = 564.955000
+            xmax = 566.204000
+            text = ""
+        intervals [464]:
+            xmin = 566.204000
+            xmax = 567.082000
+            text = "SPEAKER_00"
+        intervals [465]:
+            xmin = 567.082000
+            xmax = 567.436000
+            text = ""
+        intervals [466]:
+            xmin = 567.436000
+            xmax = 572.566000
+            text = "SPEAKER_00"
+        intervals [467]:
+            xmin = 572.566000
+            xmax = 573.072000
+            text = ""
+        intervals [468]:
+            xmin = 573.072000
+            xmax = 574.118000
+            text = "SPEAKER_00"
+        intervals [469]:
+            xmin = 574.118000
+            xmax = 574.793000
+            text = ""
+        intervals [470]:
+            xmin = 574.793000
+            xmax = 575.265000
+            text = "SPEAKER_00"
+        intervals [471]:
+            xmin = 575.265000
+            xmax = 575.452000
+            text = ""
+        intervals [472]:
+            xmin = 575.452000
+            xmax = 576.718000
+            text = "SPEAKER_00"
+        intervals [473]:
+            xmin = 576.718000
+            xmax = 576.835000
+            text = ""
+        intervals [474]:
+            xmin = 576.835000
+            xmax = 577.966000
+            text = "SPEAKER_00"
+        intervals [475]:
+            xmin = 577.966000
+            xmax = 578.489000
+            text = ""
+        intervals [476]:
+            xmin = 578.489000
+            xmax = 580.700000
+            text = "SPEAKER_00"
+        intervals [477]:
+            xmin = 580.700000
+            xmax = 581.037000
+            text = ""
+        intervals [478]:
+            xmin = 581.037000
+            xmax = 585.121000
+            text = "SPEAKER_00"
+        intervals [479]:
+            xmin = 585.121000
+            xmax = 586.403000
+            text = ""
+        intervals [480]:
+            xmin = 586.403000
+            xmax = 589.576000
+            text = "SPEAKER_00"
+        intervals [481]:
+            xmin = 589.576000
+            xmax = 589.745000
+            text = ""
+        intervals [482]:
+            xmin = 589.745000
+            xmax = 591.821000
+            text = "SPEAKER_00"
+        intervals [483]:
+            xmin = 591.821000
+            xmax = 592.664000
+            text = ""
+        intervals [484]:
+            xmin = 592.664000
+            xmax = 593.204000
+            text = "SPEAKER_00"
+        intervals [485]:
+            xmin = 593.204000
+            xmax = 593.980000
+            text = ""
+        intervals [486]:
+            xmin = 593.980000
+            xmax = 594.183000
+            text = "SPEAKER_00"
+        intervals [487]:
+            xmin = 594.183000
+            xmax = 594.436000
+            text = ""
+        intervals [488]:
+            xmin = 594.436000
+            xmax = 595.111000
+            text = "SPEAKER_00"
+        intervals [489]:
+            xmin = 595.111000
+            xmax = 596.090000
+            text = ""
+        intervals [490]:
+            xmin = 596.090000
+            xmax = 596.411000
+            text = "SPEAKER_00"
+        intervals [491]:
+            xmin = 596.411000
+            xmax = 597.035000
+            text = ""
+        intervals [492]:
+            xmin = 597.035000
+            xmax = 599.583000
+            text = "SPEAKER_00"
+        intervals [493]:
+            xmin = 599.583000
+            xmax = 599.700000
+            text = ""
+    item [4]:
+        class = "IntervalTier"
+        name = "Fine-tune speaker 2"
+        xmin = 0
+        xmax = 599.700000
+        intervals: size = 127
+        intervals [1]:
+            xmin = 0.000000
+            xmax = 30.220000
+            text = ""
+        intervals [2]:
+            xmin = 30.220000
+            xmax = 31.047000
+            text = "SPEAKER_01"
+        intervals [3]:
+            xmin = 31.047000
+            xmax = 40.210000
+            text = ""
+        intervals [4]:
+            xmin = 40.210000
+            xmax = 40.834000
+            text = "SPEAKER_01"
+        intervals [5]:
+            xmin = 40.834000
+            xmax = 42.404000
+            text = ""
+        intervals [6]:
+            xmin = 42.404000
+            xmax = 42.877000
+            text = "SPEAKER_01"
+        intervals [7]:
+            xmin = 42.877000
+            xmax = 46.268000
+            text = ""
+        intervals [8]:
+            xmin = 46.268000
+            xmax = 46.859000
+            text = "SPEAKER_01"
+        intervals [9]:
+            xmin = 46.859000
+            xmax = 52.073000
+            text = ""
+        intervals [10]:
+            xmin = 52.073000
+            xmax = 52.512000
+            text = "SPEAKER_01"
+        intervals [11]:
+            xmin = 52.512000
+            xmax = 79.225000
+            text = ""
+        intervals [12]:
+            xmin = 79.225000
+            xmax = 79.934000
+            text = "SPEAKER_01"
+        intervals [13]:
+            xmin = 79.934000
+            xmax = 93.502000
+            text = ""
+        intervals [14]:
+            xmin = 93.502000
+            xmax = 94.903000
+            text = "SPEAKER_01"
+        intervals [15]:
+            xmin = 94.903000
+            xmax = 100.657000
+            text = ""
+        intervals [16]:
+            xmin = 100.657000
+            xmax = 101.231000
+            text = "SPEAKER_01"
+        intervals [17]:
+            xmin = 101.231000
+            xmax = 111.102000
+            text = ""
+        intervals [18]:
+            xmin = 111.102000
+            xmax = 111.473000
+            text = "SPEAKER_01"
+        intervals [19]:
+            xmin = 111.473000
+            xmax = 112.823000
+            text = ""
+        intervals [20]:
+            xmin = 112.823000
+            xmax = 113.127000
+            text = "SPEAKER_01"
+        intervals [21]:
+            xmin = 113.127000
+            xmax = 119.354000
+            text = ""
+        intervals [22]:
+            xmin = 119.354000
+            xmax = 119.759000
+            text = "SPEAKER_01"
+        intervals [23]:
+            xmin = 119.759000
+            xmax = 133.934000
+            text = ""
+        intervals [24]:
+            xmin = 133.934000
+            xmax = 134.727000
+            text = "SPEAKER_01"
+        intervals [25]:
+            xmin = 134.727000
+            xmax = 147.248000
+            text = ""
+        intervals [26]:
+            xmin = 147.248000
+            xmax = 147.839000
+            text = "SPEAKER_01"
+        intervals [27]:
+            xmin = 147.839000
+            xmax = 156.715000
+            text = ""
+        intervals [28]:
+            xmin = 156.715000
+            xmax = 157.053000
+            text = "SPEAKER_01"
+        intervals [29]:
+            xmin = 157.053000
+            xmax = 159.820000
+            text = ""
+        intervals [30]:
+            xmin = 159.820000
+            xmax = 160.073000
+            text = "SPEAKER_01"
+        intervals [31]:
+            xmin = 160.073000
+            xmax = 174.755000
+            text = ""
+        intervals [32]:
+            xmin = 174.755000
+            xmax = 175.160000
+            text = "SPEAKER_01"
+        intervals [33]:
+            xmin = 175.160000
+            xmax = 203.999000
+            text = ""
+        intervals [34]:
+            xmin = 203.999000
+            xmax = 204.927000
+            text = "SPEAKER_01"
+        intervals [35]:
+            xmin = 204.927000
+            xmax = 204.944000
+            text = ""
+        intervals [36]:
+            xmin = 204.944000
+            xmax = 205.400000
+            text = "SPEAKER_01"
+        intervals [37]:
+            xmin = 205.400000
+            xmax = 214.782000
+            text = ""
+        intervals [38]:
+            xmin = 214.782000
+            xmax = 215.221000
+            text = "SPEAKER_01"
+        intervals [39]:
+            xmin = 215.221000
+            xmax = 217.178000
+            text = ""
+        intervals [40]:
+            xmin = 217.178000
+            xmax = 217.752000
+            text = "SPEAKER_01"
+        intervals [41]:
+            xmin = 217.752000
+            xmax = 245.410000
+            text = ""
+        intervals [42]:
+            xmin = 245.410000
+            xmax = 245.663000
+            text = "SPEAKER_01"
+        intervals [43]:
+            xmin = 245.663000
+            xmax = 249.578000
+            text = ""
+        intervals [44]:
+            xmin = 249.578000
+            xmax = 249.814000
+            text = "SPEAKER_01"
+        intervals [45]:
+            xmin = 249.814000
+            xmax = 250.844000
+            text = ""
+        intervals [46]:
+            xmin = 250.844000
+            xmax = 250.962000
+            text = "SPEAKER_01"
+        intervals [47]:
+            xmin = 250.962000
+            xmax = 262.488000
+            text = ""
+        intervals [48]:
+            xmin = 262.488000
+            xmax = 263.399000
+            text = "SPEAKER_01"
+        intervals [49]:
+            xmin = 263.399000
+            xmax = 275.802000
+            text = ""
+        intervals [50]:
+            xmin = 275.802000
+            xmax = 276.325000
+            text = "SPEAKER_01"
+        intervals [51]:
+            xmin = 276.325000
+            xmax = 310.075000
+            text = ""
+        intervals [52]:
+            xmin = 310.075000
+            xmax = 311.138000
+            text = "SPEAKER_01"
+        intervals [53]:
+            xmin = 311.138000
+            xmax = 311.425000
+            text = ""
+        intervals [54]:
+            xmin = 311.425000
+            xmax = 311.864000
+            text = "SPEAKER_01"
+        intervals [55]:
+            xmin = 311.864000
+            xmax = 328.368000
+            text = ""
+        intervals [56]:
+            xmin = 328.368000
+            xmax = 329.195000
+            text = "SPEAKER_01"
+        intervals [57]:
+            xmin = 329.195000
+            xmax = 336.552000
+            text = ""
+        intervals [58]:
+            xmin = 336.552000
+            xmax = 336.788000
+            text = "SPEAKER_01"
+        intervals [59]:
+            xmin = 336.788000
+            xmax = 338.307000
+            text = ""
+        intervals [60]:
+            xmin = 338.307000
+            xmax = 338.948000
+            text = "SPEAKER_01"
+        intervals [61]:
+            xmin = 338.948000
+            xmax = 349.057000
+            text = ""
+        intervals [62]:
+            xmin = 349.057000
+            xmax = 349.732000
+            text = "SPEAKER_01"
+        intervals [63]:
+            xmin = 349.732000
+            xmax = 354.760000
+            text = ""
+        intervals [64]:
+            xmin = 354.760000
+            xmax = 355.637000
+            text = "SPEAKER_01"
+        intervals [65]:
+            xmin = 355.637000
+            xmax = 356.363000
+            text = ""
+        intervals [66]:
+            xmin = 356.363000
+            xmax = 356.684000
+            text = "SPEAKER_01"
+        intervals [67]:
+            xmin = 356.684000
+            xmax = 359.367000
+            text = ""
+        intervals [68]:
+            xmin = 359.367000
+            xmax = 359.654000
+            text = "SPEAKER_01"
+        intervals [69]:
+            xmin = 359.654000
+            xmax = 362.557000
+            text = ""
+        intervals [70]:
+            xmin = 362.557000
+            xmax = 363.418000
+            text = "SPEAKER_01"
+        intervals [71]:
+            xmin = 363.418000
+            xmax = 367.619000
+            text = ""
+        intervals [72]:
+            xmin = 367.619000
+            xmax = 368.429000
+            text = "SPEAKER_01"
+        intervals [73]:
+            xmin = 368.429000
+            xmax = 371.973000
+            text = ""
+        intervals [74]:
+            xmin = 371.973000
+            xmax = 372.547000
+            text = "SPEAKER_01"
+        intervals [75]:
+            xmin = 372.547000
+            xmax = 378.470000
+            text = ""
+        intervals [76]:
+            xmin = 378.470000
+            xmax = 379.128000
+            text = "SPEAKER_01"
+        intervals [77]:
+            xmin = 379.128000
+            xmax = 401.437000
+            text = ""
+        intervals [78]:
+            xmin = 401.437000
+            xmax = 402.129000
+            text = "SPEAKER_01"
+        intervals [79]:
+            xmin = 402.129000
+            xmax = 409.486000
+            text = ""
+        intervals [80]:
+            xmin = 409.486000
+            xmax = 409.925000
+            text = "SPEAKER_01"
+        intervals [81]:
+            xmin = 409.925000
+            xmax = 411.477000
+            text = ""
+        intervals [82]:
+            xmin = 411.477000
+            xmax = 412.034000
+            text = "SPEAKER_01"
+        intervals [83]:
+            xmin = 412.034000
+            xmax = 415.645000
+            text = ""
+        intervals [84]:
+            xmin = 415.645000
+            xmax = 416.117000
+            text = "SPEAKER_01"
+        intervals [85]:
+            xmin = 416.117000
+            xmax = 423.475000
+            text = ""
+        intervals [86]:
+            xmin = 423.475000
+            xmax = 423.677000
+            text = "SPEAKER_01"
+        intervals [87]:
+            xmin = 423.677000
+            xmax = 436.486000
+            text = ""
+        intervals [88]:
+            xmin = 436.486000
+            xmax = 436.992000
+            text = "SPEAKER_01"
+        intervals [89]:
+            xmin = 436.992000
+            xmax = 444.063000
+            text = ""
+        intervals [90]:
+            xmin = 444.063000
+            xmax = 445.025000
+            text = "SPEAKER_01"
+        intervals [91]:
+            xmin = 445.025000
+            xmax = 450.172000
+            text = ""
+        intervals [92]:
+            xmin = 450.172000
+            xmax = 450.425000
+            text = "SPEAKER_01"
+        intervals [93]:
+            xmin = 450.425000
+            xmax = 457.040000
+            text = ""
+        intervals [94]:
+            xmin = 457.040000
+            xmax = 457.428000
+            text = "SPEAKER_01"
+        intervals [95]:
+            xmin = 457.428000
+            xmax = 463.300000
+            text = ""
+        intervals [96]:
+            xmin = 463.300000
+            xmax = 464.498000
+            text = "SPEAKER_01"
+        intervals [97]:
+            xmin = 464.498000
+            xmax = 478.302000
+            text = ""
+        intervals [98]:
+            xmin = 478.302000
+            xmax = 478.505000
+            text = "SPEAKER_01"
+        intervals [99]:
+            xmin = 478.505000
+            xmax = 482.791000
+            text = ""
+        intervals [100]:
+            xmin = 482.791000
+            xmax = 482.842000
+            text = "SPEAKER_01"
+        intervals [101]:
+            xmin = 482.842000
+            xmax = 483.112000
+            text = ""
+        intervals [102]:
+            xmin = 483.112000
+            xmax = 484.546000
+            text = "SPEAKER_01"
+        intervals [103]:
+            xmin = 484.546000
+            xmax = 492.680000
+            text = ""
+        intervals [104]:
+            xmin = 492.680000
+            xmax = 492.883000
+            text = "SPEAKER_01"
+        intervals [105]:
+            xmin = 492.883000
+            xmax = 492.950000
+            text = ""
+        intervals [106]:
+            xmin = 492.950000
+            xmax = 493.119000
+            text = "SPEAKER_01"
+        intervals [107]:
+            xmin = 493.119000
+            xmax = 507.580000
+            text = ""
+        intervals [108]:
+            xmin = 507.580000
+            xmax = 507.951000
+            text = "SPEAKER_01"
+        intervals [109]:
+            xmin = 507.951000
+            xmax = 517.857000
+            text = ""
+        intervals [110]:
+            xmin = 517.857000
+            xmax = 518.633000
+            text = "SPEAKER_01"
+        intervals [111]:
+            xmin = 518.633000
+            xmax = 545.127000
+            text = ""
+        intervals [112]:
+            xmin = 545.127000
+            xmax = 546.123000
+            text = "SPEAKER_01"
+        intervals [113]:
+            xmin = 546.123000
+            xmax = 547.355000
+            text = ""
+        intervals [114]:
+            xmin = 547.355000
+            xmax = 547.456000
+            text = "SPEAKER_01"
+        intervals [115]:
+            xmin = 547.456000
+            xmax = 551.320000
+            text = ""
+        intervals [116]:
+            xmin = 551.320000
+            xmax = 552.079000
+            text = "SPEAKER_01"
+        intervals [117]:
+            xmin = 552.079000
+            xmax = 554.527000
+            text = ""
+        intervals [118]:
+            xmin = 554.527000
+            xmax = 554.999000
+            text = "SPEAKER_01"
+        intervals [119]:
+            xmin = 554.999000
+            xmax = 555.218000
+            text = ""
+        intervals [120]:
+            xmin = 555.218000
+            xmax = 555.572000
+            text = "SPEAKER_01"
+        intervals [121]:
+            xmin = 555.572000
+            xmax = 567.487000
+            text = ""
+        intervals [122]:
+            xmin = 567.487000
+            xmax = 568.111000
+            text = "SPEAKER_01"
+        intervals [123]:
+            xmin = 568.111000
+            xmax = 578.708000
+            text = ""
+        intervals [124]:
+            xmin = 578.708000
+            xmax = 579.501000
+            text = "SPEAKER_01"
+        intervals [125]:
+            xmin = 579.501000
+            xmax = 590.302000
+            text = ""
+        intervals [126]:
+            xmin = 590.302000
+            xmax = 590.758000
+            text = "SPEAKER_01"
+        intervals [127]:
+            xmin = 590.758000
+            xmax = 599.700000
+            text = ""

@@ -1,0 +1,35 @@
+# Download the 26 mixed (inLine + outLine) dev recordings to the local folder "babel_diarization".
+#
+# Run from the directory that CONTAINS the local babel_diarization folder:
+#   mkdir -p babel_diarization
+#   sftp -b download_mixed_audio.sftp map22@<your-hpc-login-host>
+# (use the same host / jump-host settings you normally use for ssh; the folder is created by the command above)
+lcd babel_diarization
+cd /projects/rps/map22/pichenylab/pyannote-test/babel_diarization/mixed_audio
+get manifest.csv
+get BABEL_BP_101_76192_20111102_164411.wav
+get BABEL_BP_101_95120_20111120_194049.wav
+get BABEL_BP_106_61385_20120227_200049.wav
+get BABEL_BP_104_93026_20120121_010508.wav
+get BABEL_BP_105_54339_20120125_230415.wav
+get BABEL_BP_107_79526_20120420_150504.wav
+get BABEL_OP1_102_13450_20120421_200138.wav
+get BABEL_OP1_103_40114_20120122_183602.wav
+get BABEL_OP1_201_96985_20130313_031020.wav
+get BABEL_OP1_204_48024_20130829_223102.wav
+get BABEL_OP1_206_92886_20121128_042622.wav
+get BABEL_OP2_202_68924_20130924_231821.wav
+get BABEL_OP2_205_35069_20130407_022433.wav
+get BABEL_OP2_207_92886_20130711_144627.wav
+get BABEL_OP2_301_71404_20131112_211451.wav
+get BABEL_OP2_302_41174_20131212_200450.wav
+get BABEL_OP2_303_55818_20131027_191439.wav
+get BABEL_OP2_304_17511_20131126_055458.wav
+get BABEL_OP3_305_39307_20140823_040640.wav
+get BABEL_OP3_306_36990_20140803_235016.wav
+get BABEL_OP3_307_88601_20140512_171733.wav
+get BABEL_OP3_401_15163_20141020_201846.wav
+get BABEL_OP3_402_70386_20141116_170547.wav
+get BABEL_OP3_403_79820_20141005_212016.wav
+get BABEL_OP3_404_33476_20141114_205102.wav
+get BABEL_OP1_203_19672_20130401_204303.wav

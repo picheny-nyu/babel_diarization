@@ -11,6 +11,14 @@ merged_audio_*/
 *.out
 *.err
 *.squashfs
-#*#
+# editor autosave files (a bare "#" would start a comment)
+\#*#
 *~
 __pycache__/
+# licensed Babel material and audio derived from it
+babel_docs/
+mixed_audio/
+channel_audio/
+transcripts_*/
+*.wav
+inference*.txt

@@ -1,0 +1,79 @@
+corpus                split      files lex segs embedded % tags/emb seg  emb time % of lex time  pure-silence s
+IARPA_BABEL_BP_101    dev          120    10068       80.7         1.36                    81.6            7745
+IARPA_BABEL_BP_101    training   17403    95533       61.3         1.34                    59.9           68921
+IARPA_BABEL_BP_104    dev          136     8948       14.8         1.19                    20.7           36263
+IARPA_BABEL_BP_104    training   15501    83671       13.9         1.21                    18.0          296841
+IARPA_BABEL_BP_105    dev          127    10228        8.5         1.29                    16.5           36267
+IARPA_BABEL_BP_105    training   15179    95026        7.8         1.30                    13.2          298541
+IARPA_BABEL_BP_106    dev          146    11185       18.3         1.40                    35.7           32789
+IARPA_BABEL_BP_106    training   14551   105988       15.9         1.42                    25.7          276423
+IARPA_BABEL_BP_107    dev          132     9466       54.0         1.65                    66.4           32387
+IARPA_BABEL_BP_107    training   10841    88087       52.4         1.63                    59.8          259386
+IARPA_BABEL_OP1_102   dev          126    10299        5.8         1.19                    12.3           35068
+IARPA_BABEL_OP1_102   training    7226    69554        5.7         1.16                    10.8          210187
+IARPA_BABEL_OP1_103   dev          250    20536        8.4         1.09                    16.6           73101
+IARPA_BABEL_OP1_103   training   26672   145526        8.7         1.10                    13.8          423864
+IARPA_BABEL_OP1_201   dev          126     9563       27.1         1.43                    48.2           32249
+IARPA_BABEL_OP1_201   training    9552    65296       25.0         1.48                    40.2          190400
+IARPA_BABEL_OP1_204   dev          125    10856       42.5         1.44                    55.7           30049
+IARPA_BABEL_OP1_204   training    8702    72302       47.1         1.45                    64.2          188005
+IARPA_BABEL_OP1_206   dev          141    10505       23.4         1.42                    41.2           33699
+IARPA_BABEL_OP1_206   training   10740    69958       32.0         1.53                    53.3          211503
+IARPA_BABEL_OP2_202   dev          142    10810       18.1         1.27                    31.5           33783
+IARPA_BABEL_OP2_202   training    6571    50194       16.0         1.31                    26.2          138223
+IARPA_BABEL_OP2_205   dev          132    10797        4.3         1.23                     8.7           34568
+IARPA_BABEL_OP2_205   training    5236    49900        3.4         1.14                     6.3          151778
+IARPA_BABEL_OP2_207   dev          132    10204       13.4         1.23                    27.9           35607
+IARPA_BABEL_OP2_207   training    6134    46077       11.9         1.24                    22.3          148601
+IARPA_BABEL_OP2_301   dev          134    11038       12.7         1.24                    25.1           34588
+IARPA_BABEL_OP2_301   training    6970    48562       12.6         1.25                    22.2          141076
+IARPA_BABEL_OP2_302   dev          140    11732        8.5         1.21                    16.4           37040
+IARPA_BABEL_OP2_302   training    7360    54311        6.0         1.20                    10.5          157104
+IARPA_BABEL_OP2_303   dev          126    10555       24.4         1.21                    37.7           35834
+IARPA_BABEL_OP2_303   training    7234    49063       23.3         1.27                    32.3          140088
+IARPA_BABEL_OP2_304   dev          122     9496       34.2         1.51                    54.2           33707
+IARPA_BABEL_OP2_304   training    6504    45398       29.7         1.48                    45.0          139788
+IARPA_BABEL_OP3_305   dev          124     9878       20.8         1.44                    37.1           33691
+IARPA_BABEL_OP3_305   training    6462    46557       18.0         1.43                    30.8          139346
+IARPA_BABEL_OP3_306   dev          136     9888       32.6         1.32                    45.8           33407
+IARPA_BABEL_OP3_306   training    6755    45287       28.9         1.37                    37.2          135058
+IARPA_BABEL_OP3_307   dev          123    10315       20.4         1.26                    34.4           30476
+IARPA_BABEL_OP3_307   training    6926    47510       15.0         1.24                    23.0          132438
+IARPA_BABEL_OP3_401   dev          124    11143       31.3         1.43                    51.3           31449
+IARPA_BABEL_OP3_401   training    7126    51191       28.7         1.49                    42.6          133097
+IARPA_BABEL_OP3_402   dev          122    11269       44.9         1.39                    60.5           31470
+IARPA_BABEL_OP3_402   training    7212    52876       37.6         1.42                    48.4          128948
+IARPA_BABEL_OP3_403   dev          122    10600       33.9         1.33                    46.2           35710
+IARPA_BABEL_OP3_403   training    7222    50494       33.2         1.39                    42.5          146964
+IARPA_BABEL_OP3_404   dev          124     9142       27.6         1.38                    40.2           27635
+IARPA_BABEL_OP3_404   training    7237    44029       23.2         1.35                    31.5          117480
+IARPA_Babel_203       dev          131    11342       16.3         1.36                    31.6           33407
+IARPA_Babel_203       training   10945    75887       13.6         1.32                    22.1          207057
+
+All splits combined, sorted by embedded % of text segments (highest first):
+corpus                 files lex segs embedded %  emb time % of lex time
+IARPA_BABEL_BP_101     17523   105601       63.2                    61.9
+IARPA_BABEL_BP_107     10973    97553       52.5                    60.4
+IARPA_BABEL_OP1_204     8827    83158       46.5                    63.2
+IARPA_BABEL_OP3_402     7334    64145       38.8                    50.4
+IARPA_BABEL_OP3_403     7344    61094       33.3                    43.1
+IARPA_BABEL_OP1_206    10881    80463       30.9                    52.0
+IARPA_BABEL_OP2_304     6626    54894       30.5                    46.5
+IARPA_BABEL_OP3_306     6891    55175       29.5                    38.6
+IARPA_BABEL_OP3_401     7250    62334       29.2                    44.0
+IARPA_BABEL_OP1_201     9678    74859       25.3                    41.1
+IARPA_BABEL_OP3_404     7361    53171       24.0                    32.9
+IARPA_BABEL_OP2_303     7360    59618       23.5                    33.1
+IARPA_BABEL_OP3_305     6586    56435       18.5                    31.8
+IARPA_BABEL_OP2_202     6713    61004       16.4                    27.1
+IARPA_BABEL_BP_106     14697   117173       16.1                    26.5
+IARPA_BABEL_OP3_307     7049    57825       16.0                    24.9
+IARPA_BABEL_BP_104     15637    92619       14.0                    18.3
+IARPA_Babel_203        11076    87229       13.9                    23.1
+IARPA_BABEL_OP2_301     7104    59600       12.6                    22.6
+IARPA_BABEL_OP2_207     6266    56281       12.2                    23.2
+IARPA_BABEL_OP1_103    26922   166062        8.7                    14.1
+IARPA_BABEL_BP_105     15306   105254        7.9                    13.5
+IARPA_BABEL_OP2_302     7500    66043        6.4                    11.4
+IARPA_BABEL_OP1_102     7352    79853        5.7                    10.9
+IARPA_BABEL_OP2_205     5368    60697        3.5                     6.7
